@@ -163,16 +163,17 @@
       "id": "launch-rewards-2026",
       "kind": "in-game",
       "title": "Launch login rewards",
-      "summary": "Pre-registration and Steam Wishlist rewards are available to every player who creates an account and logs in during the reward period.",
+      "summary": "Log in for pet and Wishlist rewards before December 1 Pacific / December 2 European maintenance. NC's published cutoff times differ by one hour; log in early.",
       "start_date": "2026-09-30",
       "end_date": "2026-12-01",
       "starts_at": "2026-09-30T13:00:00Z",
-      "ends_at": "2026-12-02T07:30:00Z",
-      "claim_by": "2026-12-09T07:30:00Z",
-      "claim_label": "In-game mail expires",
-      "timing_note": "Log in before the December 1 maintenance cutoff in Pacific time (December 2 in Central). Collect the mailed rewards before the separate mail expiry.",
+      "timing_note": "NC's Pacific and European login and mail-expiry times each disagree by one hour. Both published times are preserved below; no single exact cutoff is confirmed. Log in and collect mail early.",
       "rewards": ["Pet: Pagati plus a choice of one additional pet", "Wishlist chest of potions, scrolls and Resurrection Spiritstones"],
-      "participation": "Create an account and log in before the cutoff. Rewards arrive automatically by in-game mail; collect them before that mail expires.",
+      "participation": "Create an account and log in before maintenance to qualify. Rewards arrive automatically by in-game mail; collect them before the separate mail expiry.",
+      "details": [
+        "Login cutoff: December 1, 23:30 PST (December 2, 1:30 AM CST in Chicago); the same table instead lists December 2, 09:30 CET (2:30 AM CST). Both say before maintenance.",
+        "In-game mail expiry: December 8, 23:30 PST (December 9, 1:30 AM CST in Chicago); the same table instead lists December 9, 09:30 CET (2:30 AM CST). This is separate from qualifying by logging in."
+      ],
       "source_url": "https://steamcommunity.com/games/3393110/announcements/detail/712288224875118658"
     },
     {
