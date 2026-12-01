@@ -163,18 +163,19 @@
       "id": "launch-rewards-2026",
       "kind": "in-game",
       "title": "Launch login rewards",
-      "summary": "Log in for pet and Wishlist rewards before December 1 Pacific / December 2 European maintenance. NC's published cutoff times differ by one hour; log in early.",
+      "summary": "Log in for pet and Wishlist rewards before scheduled maintenance on December 2 at 12:30 AM CST in Chicago. The reward table still lists conflicting later times.",
       "start_date": "2026-09-30",
       "end_date": "2026-12-01",
       "starts_at": "2026-09-30T13:00:00Z",
-      "timing_note": "NC's Pacific and European login and mail-expiry times each disagree by one hour. Both published times are preserved below; no single exact cutoff is confirmed. Log in and collect mail early.",
+      "timing_note": "Game login will be unavailable from scheduled maintenance on December 2 at 12:30 AM CST in Chicago (December 1, 22:30 PST / December 2, 07:30 CET), planned for 2 hours 30 minutes. Log in before it starts. This does not resolve the reward table's conflicting later login and mail-expiry rows below. Maintenance timing is subject to change.",
       "rewards": ["Pet: Pagati plus a choice of one additional pet", "Wishlist chest of potions, scrolls and Resurrection Spiritstones"],
       "participation": "Create an account and log in before maintenance to qualify. Rewards arrive automatically by in-game mail; collect them before the separate mail expiry.",
       "details": [
         "Login cutoff: December 1, 23:30 PST (December 2, 1:30 AM CST in Chicago); the same table instead lists December 2, 09:30 CET (2:30 AM CST). Both say before maintenance.",
         "In-game mail expiry: December 8, 23:30 PST (December 9, 1:30 AM CST in Chicago); the same table instead lists December 9, 09:30 CET (2:30 AM CST). This is separate from qualifying by logging in."
       ],
-      "source_url": "https://steamcommunity.com/games/3393110/announcements/detail/712288224875118658"
+      "source_url": "https://steamcommunity.com/games/3393110/announcements/detail/712288224875118658",
+      "action_url": "https://aion2.plaync.com/en-us/board/notice/view?articleId=6b0ea8b04d404d0c154209bb"
     },
     {
       "id": "halloween-event-2026",
@@ -404,10 +405,10 @@
       "id": "atreias-call-attendance-2026",
       "kind": "in-game",
       "title": "Atreia's Call: 28-day attendance",
-      "summary": "Log in on 28 days to collect growth items, dungeon tickets and Odyle Energy.",
+      "summary": "Collect growth items, dungeon tickets and Odyle Energy on the 28-day track. Check the in-game deadline and collect before December 2 at 12:30 AM CST maintenance; published closing dates conflict.",
       "start_date": "2026-10-28",
       "end_date": "2026-12-02",
-      "timing_note": "Scheduled to begin after October 28 maintenance; event activation is unconfirmed. The event directory publishes October 28-December 2, while the article lists both December 1 and December 2 maintenance as its closing date without identifying the regions. This conflict is unresolved; no exact participation or later claim cutoff is confirmed.",
+      "timing_note": "Scheduled to begin after October 28 maintenance; event activation is unconfirmed. The event directory publishes October 28-December 2, while the article lists both December 1 and December 2 maintenance as its closing date without identifying the regions. This conflict remains unresolved. Game login will be unavailable from December 2 at 12:30 AM CST in Chicago for a scheduled 2 hours 30 minutes. Collect available rewards before maintenance; this is not a newly confirmed event or claim cutoff.",
       "rewards": [
         "Days 7, 14, 21 and 28: 2 Odyle Energy (Bound) each",
         "Days 6, 13, 20 and 27: 2,000 Soul Crystals (Bound) each",
@@ -420,16 +421,17 @@
         "Event Odyle Energy, Unknown Fissure Challenge Tickets and Content Usage Ticket Selection Chests are removed December 16 at 2:00 AM CST in Chicago (12:00 AM PST). Use them before removal; this is not the participation cutoff or an extended claim window.",
         "The closing dates and weekday labels in the notice disagree. Confirm the displayed in-game deadline; do not assume the later date is guaranteed."
       ],
-      "source_url": "https://aion2.plaync.com/en-us/eventon/board/event_notice/view?articleId=50000042"
+      "source_url": "https://aion2.plaync.com/en-us/eventon/board/event_notice/view?articleId=50000042",
+      "action_url": "https://aion2.plaync.com/en-us/board/notice/view?articleId=6b0ea8b04d404d0c154209bb"
     },
     {
       "id": "prelude-to-flight-daeva-pass-2026",
       "kind": "in-game",
       "title": "Daeva Pass: Prelude to Flight",
-      "summary": "Complete missions for a free Basic reward track; an optional Premium track costs 1,000 Quna per character.",
+      "summary": "Complete missions for a free Basic track; optional Premium costs 1,000 Quna per character. Check and claim before December 2 at 12:30 AM CST maintenance; published claim dates conflict.",
       "start_date": "2026-10-28",
       "end_date": "2026-12-02",
-      "timing_note": "The published sales window is October 28 at 12:00 AM PDT through December 2 at 12:00 AM PST (2:00 AM Chicago on both dates). The sales table does not confirm event activation. The gameplay section instead ends purchases, missions and claims at December 1 PST / December 2 CET maintenance; later notes allow Season 1 claims until December 15 PST maintenance. These conflicting cutoffs remain unresolved. No exact event or claim deadline is asserted here.",
+      "timing_note": "The published sales window is October 28 at 12:00 AM PDT through December 2 at 12:00 AM PST (2:00 AM Chicago on both dates). The sales table does not confirm event activation. The gameplay section instead ends purchases, missions and claims at December 1 PST / December 2 CET maintenance; later notes allow Season 1 claims until December 15 PST maintenance. These conflicting cutoffs remain unresolved. Game login will be unavailable from December 2 at 12:30 AM CST in Chicago for a scheduled 2 hours 30 minutes. Check the in-game deadline and claim early; no later claim extension is assumed.",
       "rewards": [
         "Free Basic track: Small Odyle Energy, Unknown Fissure and Nightmare Dungeon Challenge Tickets, Battle Enhance Scrolls and Resurrection Spiritstones (Bound)",
         "Optional Premium: Odyle Energy and larger consumable quantities, plus 20 Battle Enhance Scrolls (Bound) on purchase",
@@ -441,7 +443,8 @@
         "The notice gives December 15 PST maintenance for Season 1 coin use and the Pass Shop. It also gives that date for reward claims, conflicting with the earlier December 1/2 claim cutoff. Confirm the in-game deadline and do not assume the later claim date is guaranteed.",
         "Small Odyle Energy, Unknown Fissure Challenge Tickets and Nightmare Dungeon Challenge Tickets from this pass are removed December 16 at 2:00 AM CST in Chicago (12:00 AM PST). Item removal is separate from pass participation, reward claims and coin use."
       ],
-      "source_url": "https://aion2.plaync.com/en-us/board/notice/view?articleId=6acf216828c7452635072d9c"
+      "source_url": "https://aion2.plaync.com/en-us/board/notice/view?articleId=6acf216828c7452635072d9c",
+      "action_url": "https://aion2.plaync.com/en-us/board/notice/view?articleId=6b0ea8b04d404d0c154209bb"
     },
     {
       "id": "global-halloween-drops-2026",
@@ -604,7 +607,7 @@
       "participation": "Once available, enter Main Menu > Sanctuary > Corroded Decontamination Facility at item level 2,100 or higher. The notice lists seven entries per week and normalized player stats. Defeat Bargott, open the reward cube, then spend coins through Event Substance Morphs; exchange limits apply weekly per server.",
       "details": [
         "Correction: the revised November 25 patch notes say the reward cube does not consume Odyle Energy. The dedicated event page still shows the older \"x Odyle energy\" placeholder.",
-        "Coins reset and are removed every Wednesday during scheduled maintenance. Spend them before the reset. The removal table lists December 2, 9 and 16 after maintenance as PST/CET dates; exact times are unpublished.",
+        "Coins reset and are removed every Wednesday during scheduled maintenance. The removal table lists December 2, 9 and 16 after maintenance as PST/CET dates. For the December 2 reset, spend coins before game login closes at scheduled maintenance: December 2, 12:30 AM CST in Chicago (December 1, 22:30 PST / December 2, 07:30 CET), planned for 2 hours 30 minutes. The exact coin deletion instant is not published; this does not shorten the overall event window.",
         "Example weekly exchanges: 1 Unique Sync Stone for 500 coins, up to five; 100,000 Abyss Points for 700 coins, once. Each Gear Change Voucher costs 500 coins, up to two of each type.",
         "All event rewards are non-tradable and delivered immediately to inventory. No later reward-claim window is published."
       ],
