@@ -163,11 +163,11 @@
       "id": "launch-rewards-2026",
       "kind": "in-game",
       "title": "Launch login rewards",
-      "summary": "Log in for pet and Wishlist rewards before scheduled maintenance on December 2 at 12:30 AM CST in Chicago. The reward table still lists conflicting later times.",
+      "summary": "The published login qualification times have passed. Eligible players should collect their pet and Wishlist reward mail before the conflicting December 9 expiry times.",
       "start_date": "2026-09-30",
       "end_date": "2026-12-01",
       "starts_at": "2026-09-30T13:00:00Z",
-      "timing_note": "Game login will be unavailable from scheduled maintenance on December 2 at 12:30 AM CST in Chicago (December 1, 22:30 PST / December 2, 07:30 CET), planned for 2 hours 30 minutes. Log in before it starts. This does not resolve the reward table's conflicting later login and mail-expiry rows below. Maintenance timing is subject to change.",
+      "timing_note": "Both published login cutoff rows have passed. The December 2 scheduled maintenance barrier began at 12:30 AM CST in Chicago (December 1, 22:30 PST / December 2, 07:30 CET), with 2 hours 30 minutes planned. This does not resolve the reward table's conflicting login and mail-expiry rows below or confirm maintenance completion. The later mail-claim window remains separate.",
       "rewards": ["Pet: Pagati plus a choice of one additional pet", "Wishlist chest of potions, scrolls and Resurrection Spiritstones"],
       "participation": "Create an account and log in before maintenance to qualify. Rewards arrive automatically by in-game mail; collect them before the separate mail expiry.",
       "details": [
@@ -405,10 +405,10 @@
       "id": "atreias-call-attendance-2026",
       "kind": "in-game",
       "title": "Atreia's Call: 28-day attendance",
-      "summary": "Collect growth items, dungeon tickets and Odyle Energy on the 28-day track. Check the in-game deadline and collect before December 2 at 12:30 AM CST maintenance; published closing dates conflict.",
+      "summary": "Collect growth items, dungeon tickets and Odyle Energy on the 28-day track. Published closing dates conflict; check the current in-game deadline and reward availability.",
       "start_date": "2026-10-28",
       "end_date": "2026-12-02",
-      "timing_note": "Scheduled to begin after October 28 maintenance; event activation is unconfirmed. The event directory publishes October 28-December 2, while the article lists both December 1 and December 2 maintenance as its closing date without identifying the regions. This conflict remains unresolved. Game login will be unavailable from December 2 at 12:30 AM CST in Chicago for a scheduled 2 hours 30 minutes. Collect available rewards before maintenance; this is not a newly confirmed event or claim cutoff.",
+      "timing_note": "Scheduled to begin after October 28 maintenance; event activation is unconfirmed. The event directory publishes October 28-December 2, while the article lists both December 1 and December 2 maintenance as its closing date without identifying the regions. This conflict remains unresolved. The December 2 scheduled maintenance login barrier at 12:30 AM CST in Chicago has passed. This does not resolve the conflicting event or claim dates; check reward availability in game when access resumes.",
       "rewards": [
         "Days 7, 14, 21 and 28: 2 Odyle Energy (Bound) each",
         "Days 6, 13, 20 and 27: 2,000 Soul Crystals (Bound) each",
@@ -428,10 +428,10 @@
       "id": "prelude-to-flight-daeva-pass-2026",
       "kind": "in-game",
       "title": "Daeva Pass: Prelude to Flight",
-      "summary": "Complete missions for a free Basic track; optional Premium costs 1,000 Quna per character. Check and claim before December 2 at 12:30 AM CST maintenance; published claim dates conflict.",
+      "summary": "The scheduled maintenance login barrier has passed. Published pass claim dates conflict; check the in-game deadline and claim any rewards still available.",
       "start_date": "2026-10-28",
       "end_date": "2026-12-02",
-      "timing_note": "The published sales window is October 28 at 12:00 AM PDT through December 2 at 12:00 AM PST (2:00 AM Chicago on both dates). The sales table does not confirm event activation. The gameplay section instead ends purchases, missions and claims at December 1 PST / December 2 CET maintenance; later notes allow Season 1 claims until December 15 PST maintenance. These conflicting cutoffs remain unresolved. Game login will be unavailable from December 2 at 12:30 AM CST in Chicago for a scheduled 2 hours 30 minutes. Check the in-game deadline and claim early; no later claim extension is assumed.",
+      "timing_note": "The published sales window is October 28 at 12:00 AM PDT through December 2 at 12:00 AM PST (2:00 AM Chicago on both dates). The sales table does not confirm event activation. The gameplay section instead ends purchases, missions and claims at December 1 PST / December 2 CET maintenance; later notes allow Season 1 claims until December 15 PST maintenance. These conflicting cutoffs remain unresolved. The December 2 scheduled maintenance login barrier at 12:30 AM CST in Chicago has passed. Check the current in-game deadline and reward availability; no later claim extension is assumed.",
       "rewards": [
         "Free Basic track: Small Odyle Energy, Unknown Fissure and Nightmare Dungeon Challenge Tickets, Battle Enhance Scrolls and Resurrection Spiritstones (Bound)",
         "Optional Premium: Odyle Energy and larger consumable quantities, plus 20 Battle Enhance Scrolls (Bound) on purchase",
@@ -607,12 +607,58 @@
       "participation": "Once available, enter Main Menu > Sanctuary > Corroded Decontamination Facility at item level 2,100 or higher. The notice lists seven entries per week and normalized player stats. Defeat Bargott, open the reward cube, then spend coins through Event Substance Morphs; exchange limits apply weekly per server.",
       "details": [
         "Correction: the revised November 25 patch notes say the reward cube does not consume Odyle Energy. The dedicated event page still shows the older \"x Odyle energy\" placeholder.",
-        "Coins reset and are removed every Wednesday during scheduled maintenance. The removal table lists December 2, 9 and 16 after maintenance as PST/CET dates. For the December 2 reset, spend coins before game login closes at scheduled maintenance: December 2, 12:30 AM CST in Chicago (December 1, 22:30 PST / December 2, 07:30 CET), planned for 2 hours 30 minutes. The exact coin deletion instant is not published; this does not shorten the overall event window.",
+        "Coins reset and are removed every Wednesday during scheduled maintenance. The removal table lists December 2, 9 and 16 after maintenance as PST/CET dates. Spend coins before each reset; the exact deletion instants are unpublished and do not extend the overall event window.",
+        "The December 2 patch announces that event coins can no longer go into Server Storage and Bargott's Frenzy timer increases from 8 to 10 minutes. Maintenance completion is not yet confirmed.",
         "Example weekly exchanges: 1 Unique Sync Stone for 500 coins, up to five; 100,000 Abyss Points for 700 coins, once. Each Gear Change Voucher costs 500 coins, up to two of each type.",
         "All event rewards are non-tradable and delivered immediately to inventory. No later reward-claim window is published."
       ],
       "source_url": "https://aion2.plaync.com/en-us/eventon/board/event_notice/view?articleId=6b069580e01c11ad96d82865",
-      "action_url": "https://aion2.plaync.com/en-us/board/update/view?articleId=6b0695806b68bef8bae9148e"
+      "action_url": "https://aion2.plaync.com/en-us/board/update/view?articleId=6b0fd000aeebab965ff06ba5"
+    },
+    {
+      "id": "atreias-winter-welcome-2026",
+      "kind": "in-game",
+      "title": "Atreia's Winter Welcome",
+      "summary": "Visit Snowman merchants for progression items, find Hidden Cubes more often and open more Expedition/Transcendence reward cubes during the published event window.",
+      "start_date": "2026-12-02",
+      "end_date": "2026-12-15",
+      "timing_note": "Scheduled after December 2 maintenance through before December 15 maintenance (PST) / December 16 (CET). Exact event times and activation remain unconfirmed.",
+      "rewards": [
+        "Level 45+ Snowman merchant: each offer costs 1,216 Kina, with weekly purchase limits per server",
+        "Wrathful Material Selection Chest x1, Unique Sync Stone x1, 6,000 Phantasmal Fragments, 15,000 Oath Coins, Rare Theostone Selection Chest x1, Radiant Odyle x1, Intermediate Manastone x1 or Intermediate Soulstone x1",
+        "Expedition/Transcendence reward cube opening limit increases from 1 to 2 without membership, or from 2 to 3 with membership"
+      ],
+      "participation": "Once available, find Snowman merchants in Verteron at Dawn Legion Base or Zumion Village (Elyos), or in Altgard at Safe Haven or Nornir Assembly (Asmodian). Merchant purchases require level 45+. Bring five Hidden Cube keys to open a Large Hidden Cube.",
+      "details": [
+        "Weekly purchase limits per server: Wrathful Material chest, Phantasmal Fragments and Oath Coins once each; Unique Sync Stones three times; Rare Theostone chest and Radiant Odyle twice each; Intermediate Manastones and Soulstones fifteen times each.",
+        "Hidden Cubes have shorter spawn intervals, and Large Hidden Cubes appear during the event.",
+        "The reward cube boost excludes Exploration (Krao, Urugugu, Fire Temple) and Sanctuary (Ludra, Bargott).",
+        "Rewards are non-tradable and delivered immediately to inventory. No later reward-claim window is published."
+      ],
+      "source_url": "https://aion2.plaync.com/en-us/eventon/board/event_notice/view?articleId=6b0fd000aeebab965ff06b84",
+      "action_url": "https://aion2.plaync.com/en-us/eventon/board/event_notice/view?articleId=6b0fd000aeebab965ff06b84"
+    },
+    {
+      "id": "pledge-of-dawn-daeva-pass-2026",
+      "kind": "in-game",
+      "title": "Daeva Pass: Pledge of Dawn",
+      "summary": "Complete missions on a free Basic track with 25 levels and repeat rewards. Optional Premium costs 500 Quna per character.",
+      "start_date": "2026-12-02",
+      "end_date": "2026-12-15",
+      "timing_note": "Scheduled after December 2 maintenance through before December 15 maintenance (PST) / December 16 (CET). Exact event times and activation remain unconfirmed. Purchases, missions, reward claims, Season 1 coin use and the Pass Shop end at that December 15/16 maintenance; the exact cutoff is unpublished.",
+      "rewards": [
+        "Basic: Small Odyle Energy, Unknown Fissure and Nightmare Dungeon Challenge Tickets, Battle Enhance Scrolls and Resurrection Spiritstones (Bound)",
+        "Optional Premium: Odyle Energy and larger consumable quantities, plus 20 Battle Enhance Scrolls (Bound) on purchase",
+        "Premium: 1,500 Daeva Pass Shop Coins: Season 1 at each of levels 2, 7, 12, 17 and 22"
+      ],
+      "participation": "Once available, open In-game menu > Subscribe, complete missions for Pass EXP and claim earned rewards in that menu. Basic is free; optional Premium is 500 Quna. Each pass is limited to one per character, and paid rewards and coins apply only to the purchasing character.",
+      "details": [
+        "Earn up to 15,000 Pass EXP per character per week. After level 25, repeat rewards are one Battle Enhance Scroll (Basic) and one Odyle Energy (Premium). Optional level purchases cost 50 Quna each.",
+        "Claim rewards and spend Season 1 coins before December 15 PST / December 16 CET scheduled maintenance; check the in-game deadline. No later claim extension is published.",
+        "Small Odyle Energy, Odyle Energy, Unknown Fissure Challenge Tickets and Nightmare Dungeon Challenge Tickets from this pass are removed December 16 at 1:00 AM CST in Chicago (December 15, 11:00 PM PST / December 16, 08:00 CET). Use these items before removal. This is separate from the maintenance-based claim cutoff."
+      ],
+      "source_url": "https://aion2.plaync.com/en-us/board/notice/view?articleId=6b0fd0004d404d0c15420ab9",
+      "action_url": "https://aion2.plaync.com/en-us/board/notice/view?articleId=6b0fd0004d404d0c15420ab9"
     }
   ]
 }
