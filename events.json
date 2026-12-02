@@ -167,7 +167,7 @@
       "start_date": "2026-09-30",
       "end_date": "2026-12-01",
       "starts_at": "2026-09-30T13:00:00Z",
-      "timing_note": "Both published login cutoff rows have passed. The December 2 scheduled maintenance barrier began at 12:30 AM CST in Chicago (December 1, 22:30 PST / December 2, 07:30 CET), with 2 hours 30 minutes planned. This does not resolve the reward table's conflicting login and mail-expiry rows below or confirm maintenance completion. The later mail-claim window remains separate.",
+      "timing_note": "Both published login cutoff rows have passed. The December 2 scheduled maintenance barrier began at 12:30 AM CST in Chicago (December 1, 22:30 PST / December 2, 07:30 CET), with 2 hours 30 minutes planned. NC now confirms maintenance is complete and servers are back online. The reward table's conflicting login and mail-expiry rows below remain unresolved. The later mail-claim window remains separate.",
       "rewards": ["Pet: Pagati plus a choice of one additional pet", "Wishlist chest of potions, scrolls and Resurrection Spiritstones"],
       "participation": "Create an account and log in before maintenance to qualify. Rewards arrive automatically by in-game mail; collect them before the separate mail expiry.",
       "details": [
@@ -408,7 +408,7 @@
       "summary": "Collect growth items, dungeon tickets and Odyle Energy on the 28-day track. Published closing dates conflict; check the current in-game deadline and reward availability.",
       "start_date": "2026-10-28",
       "end_date": "2026-12-02",
-      "timing_note": "Scheduled to begin after October 28 maintenance; event activation is unconfirmed. The event directory publishes October 28-December 2, while the article lists both December 1 and December 2 maintenance as its closing date without identifying the regions. This conflict remains unresolved. The December 2 scheduled maintenance login barrier at 12:30 AM CST in Chicago has passed. This does not resolve the conflicting event or claim dates; check reward availability in game when access resumes.",
+      "timing_note": "Scheduled to begin after October 28 maintenance; event activation is unconfirmed. The event directory publishes October 28-December 2, while the article lists both December 1 and December 2 maintenance as its closing date without identifying the regions. This conflict remains unresolved. The December 2 scheduled maintenance login barrier at 12:30 AM CST in Chicago has passed. This does not resolve the conflicting event or claim dates; NC confirms servers are back online, so check current reward availability in game.",
       "rewards": [
         "Days 7, 14, 21 and 28: 2 Odyle Energy (Bound) each",
         "Days 6, 13, 20 and 27: 2,000 Soul Crystals (Bound) each",
@@ -608,7 +608,7 @@
       "details": [
         "Correction: the revised November 25 patch notes say the reward cube does not consume Odyle Energy. The dedicated event page still shows the older \"x Odyle energy\" placeholder.",
         "Coins reset and are removed every Wednesday during scheduled maintenance. The removal table lists December 2, 9 and 16 after maintenance as PST/CET dates. Spend coins before each reset; the exact deletion instants are unpublished and do not extend the overall event window.",
-        "The December 2 patch announces that event coins can no longer go into Server Storage and Bargott's Frenzy timer increases from 8 to 10 minutes. Maintenance completion is not yet confirmed.",
+        "The December 2 patch announces that event coins can no longer go into Server Storage and Bargott's Frenzy timer increases from 8 to 10 minutes. NC now confirms maintenance is complete and servers are online; event activation is not separately confirmed.",
         "Example weekly exchanges: 1 Unique Sync Stone for 500 coins, up to five; 100,000 Abyss Points for 700 coins, once. Each Gear Change Voucher costs 500 coins, up to two of each type.",
         "All event rewards are non-tradable and delivered immediately to inventory. No later reward-claim window is published."
       ],
@@ -622,7 +622,7 @@
       "summary": "Visit Snowman merchants for progression items, find Hidden Cubes more often and open more Expedition/Transcendence reward cubes during the published event window.",
       "start_date": "2026-12-02",
       "end_date": "2026-12-15",
-      "timing_note": "Scheduled after December 2 maintenance through before December 15 maintenance (PST) / December 16 (CET). Exact event times and activation remain unconfirmed.",
+      "timing_note": "Scheduled after December 2 maintenance through before December 15 maintenance (PST) / December 16 (CET). Exact event times remain unconfirmed. NC now confirms December 2 maintenance is complete and servers are online. Event activation is not separately confirmed; check in game.",
       "rewards": [
         "Level 45+ Snowman merchant: each offer costs 1,216 Kina, with weekly purchase limits per server",
         "Wrathful Material Selection Chest x1, Unique Sync Stone x1, 6,000 Phantasmal Fragments, 15,000 Oath Coins, Rare Theostone Selection Chest x1, Radiant Odyle x1, Intermediate Manastone x1 or Intermediate Soulstone x1",
@@ -636,7 +636,7 @@
         "Rewards are non-tradable and delivered immediately to inventory. No later reward-claim window is published."
       ],
       "source_url": "https://aion2.plaync.com/en-us/eventon/board/event_notice/view?articleId=6b0fd000aeebab965ff06b84",
-      "action_url": "https://aion2.plaync.com/en-us/eventon/board/event_notice/view?articleId=6b0fd000aeebab965ff06b84"
+      "action_url": "https://aion2.plaync.com/en-us/board/notice/view?articleId=6b0ea8b04d404d0c154209bb"
     },
     {
       "id": "pledge-of-dawn-daeva-pass-2026",
@@ -645,7 +645,7 @@
       "summary": "Complete missions on a free Basic track with 25 levels and repeat rewards. Optional Premium costs 500 Quna per character.",
       "start_date": "2026-12-02",
       "end_date": "2026-12-15",
-      "timing_note": "Scheduled after December 2 maintenance through before December 15 maintenance (PST) / December 16 (CET). Exact event times and activation remain unconfirmed. Purchases, missions, reward claims, Season 1 coin use and the Pass Shop end at that December 15/16 maintenance; the exact cutoff is unpublished.",
+      "timing_note": "Scheduled after December 2 maintenance through before December 15 maintenance (PST) / December 16 (CET). Exact event times remain unconfirmed. Purchases, missions, reward claims, Season 1 coin use and the Pass Shop end at that December 15/16 maintenance; the exact cutoff is unpublished. NC now confirms December 2 maintenance is complete and servers are online. Event activation is not separately confirmed; check in game.",
       "rewards": [
         "Basic: Small Odyle Energy, Unknown Fissure and Nightmare Dungeon Challenge Tickets, Battle Enhance Scrolls and Resurrection Spiritstones (Bound)",
         "Optional Premium: Odyle Energy and larger consumable quantities, plus 20 Battle Enhance Scrolls (Bound) on purchase",
@@ -658,7 +658,7 @@
         "Small Odyle Energy, Odyle Energy, Unknown Fissure Challenge Tickets and Nightmare Dungeon Challenge Tickets from this pass are removed December 16 at 1:00 AM CST in Chicago (December 15, 11:00 PM PST / December 16, 08:00 CET). Use these items before removal. This is separate from the maintenance-based claim cutoff."
       ],
       "source_url": "https://aion2.plaync.com/en-us/board/notice/view?articleId=6b0fd0004d404d0c15420ab9",
-      "action_url": "https://aion2.plaync.com/en-us/board/notice/view?articleId=6b0fd0004d404d0c15420ab9"
+      "action_url": "https://aion2.plaync.com/en-us/board/notice/view?articleId=6b0ea8b04d404d0c154209bb"
     }
   ]
 }
