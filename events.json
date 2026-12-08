@@ -163,19 +163,19 @@
       "id": "launch-rewards-2026",
       "kind": "in-game",
       "title": "Launch login rewards",
-      "summary": "The published login qualification times have passed. Eligible players should collect their pet and Wishlist reward mail before the conflicting December 9 expiry times.",
+      "summary": "The login qualification window has closed. Eligible players should collect remaining pet and Wishlist reward mail before scheduled maintenance on December 8 at 11:00 PM CST in Chicago.",
       "start_date": "2026-09-30",
       "end_date": "2026-12-01",
       "starts_at": "2026-09-30T13:00:00Z",
-      "timing_note": "Both published login cutoff rows have passed. The December 2 scheduled maintenance barrier began at 12:30 AM CST in Chicago (December 1, 22:30 PST / December 2, 07:30 CET), with 2 hours 30 minutes planned. NC now confirms maintenance is complete and servers are back online. The reward table's conflicting login and mail-expiry rows below remain unresolved. The later mail-claim window remains separate.",
+      "timing_note": "Game login will be unavailable from scheduled maintenance on December 8 at 11:00 PM CST in Chicago (December 8, 21:00 PST / December 9, 06:00 CET), with 3 hours 30 minutes planned. Collect remaining launch reward mail before login closes. The reward table's conflicting December 9 mail-expiry rows below remain unresolved; maintenance start is a practical collection limit, not a confirmed unified mail expiry.",
       "rewards": ["Pet: Pagati plus a choice of one additional pet", "Wishlist chest of potions, scrolls and Resurrection Spiritstones"],
-      "participation": "Create an account and log in before maintenance to qualify. Rewards arrive automatically by in-game mail; collect them before the separate mail expiry.",
+      "participation": "The published account-creation and login qualification window has closed. Eligible players should open in-game mail and collect remaining pet and Wishlist rewards before the newly scheduled maintenance begins.",
       "details": [
         "Login cutoff: December 1, 23:30 PST (December 2, 1:30 AM CST in Chicago); the same table instead lists December 2, 09:30 CET (2:30 AM CST). Both say before maintenance.",
         "In-game mail expiry: December 8, 23:30 PST (December 9, 1:30 AM CST in Chicago); the same table instead lists December 9, 09:30 CET (2:30 AM CST). This is separate from qualifying by logging in."
       ],
       "source_url": "https://steamcommunity.com/games/3393110/announcements/detail/712288224875118658",
-      "action_url": "https://aion2.plaync.com/en-us/board/notice/view?articleId=6b0ea8b04d404d0c154209bb"
+      "action_url": "https://aion2.plaync.com/en-us/board/notice/view?articleId=6b17f140321f23071b285b5c"
     },
     {
       "id": "halloween-event-2026",
@@ -608,12 +608,13 @@
       "details": [
         "Correction: the revised November 25 patch notes say the reward cube does not consume Odyle Energy. The dedicated event page still shows the older \"x Odyle energy\" placeholder.",
         "Coins reset and are removed every Wednesday during scheduled maintenance. The removal table lists December 2, 9 and 16 after maintenance as PST/CET dates. Spend coins before each reset; the exact deletion instants are unpublished and do not extend the overall event window.",
+        "For the December 9 weekly reset, use remaining coins through Event Substance Morphs before game login closes for scheduled maintenance: December 8, 11:00 PM CST in Chicago (December 8, 21:00 PST / December 9, 06:00 CET). Planned downtime is 3 hours 30 minutes. The precise coin deletion instant remains unpublished; the event continues beyond this reset.",
         "The December 2 patch announces that event coins can no longer go into Server Storage and Bargott's Frenzy timer increases from 8 to 10 minutes. NC now confirms maintenance is complete and servers are online; event activation is not separately confirmed.",
         "Example weekly exchanges: 1 Unique Sync Stone for 500 coins, up to five; 100,000 Abyss Points for 700 coins, once. Each Gear Change Voucher costs 500 coins, up to two of each type.",
         "All event rewards are non-tradable and delivered immediately to inventory. No later reward-claim window is published."
       ],
       "source_url": "https://aion2.plaync.com/en-us/eventon/board/event_notice/view?articleId=6b069580e01c11ad96d82865",
-      "action_url": "https://aion2.plaync.com/en-us/board/update/view?articleId=6b0fd000aeebab965ff06ba5"
+      "action_url": "https://aion2.plaync.com/en-us/board/notice/view?articleId=6b17f140321f23071b285b5c"
     },
     {
       "id": "atreias-winter-welcome-2026",
