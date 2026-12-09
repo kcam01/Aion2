@@ -660,6 +660,27 @@
       ],
       "source_url": "https://aion2.plaync.com/en-us/board/notice/view?articleId=6b0fd0004d404d0c15420ab9",
       "action_url": "https://aion2.plaync.com/en-us/board/notice/view?articleId=6b0ea8b04d404d0c154209bb"
+    },
+    {
+      "id": "odyle-energy-kina-conversion-2026",
+      "kind": "in-game",
+      "title": "Odyle Energy to Kina exchange",
+      "summary": "The December 8/9 patch announces a temporary Substance Morph recipe to convert bound Odyle Energy into bound Kina.",
+      "start_date": "2026-12-08",
+      "end_date": "2026-12-15",
+      "ends_at": "2026-12-16T07:00:00Z",
+      "timing_note": "Announced with the December 8 (PST) / December 9 (CET) update. The exact opening time and recipe availability remain unconfirmed. The recipe is removed December 16 at 1:00 AM CST in Chicago (December 15, 11:00 PM PST / December 16, 08:00 CET).",
+      "rewards": [
+        "Odyle Energy (Bound) converts to 100,000 Kina (Bound)",
+        "Small Odyle Energy (Bound) converts to 25,000 Kina (Bound)"
+      ],
+      "participation": "Once available, find the Odyle Energy conversion recipe in Substance Morphs. Choose whether to exchange eligible bound energy items for bound Kina, and complete any exchanges before the recipe is removed.",
+      "details": [
+        "The confirmed cutoff is for using the conversion recipe. No separate reward-claim window is published.",
+        "Check that the recipe is available in game; the patch announcement alone does not confirm activation."
+      ],
+      "source_url": "https://aion2.plaync.com/en-us/board/update/view?articleId=6b18b3763a907c0a3cccdf15",
+      "action_url": "https://aion2.plaync.com/en-us/board/update/view?articleId=6b18b3763a907c0a3cccdf15"
     }
   ]
 }
