@@ -163,13 +163,13 @@
       "id": "launch-rewards-2026",
       "kind": "in-game",
       "title": "Launch login rewards",
-      "summary": "The login qualification window has closed. Eligible players should collect remaining pet and Wishlist reward mail before scheduled maintenance on December 8 at 11:00 PM CST in Chicago.",
+      "summary": "The published login qualification and mail collection windows have ended. NC confirms December 8/9 maintenance is complete and servers are back online.",
       "start_date": "2026-09-30",
       "end_date": "2026-12-01",
       "starts_at": "2026-09-30T13:00:00Z",
-      "timing_note": "Game login will be unavailable from scheduled maintenance on December 8 at 11:00 PM CST in Chicago (December 8, 21:00 PST / December 9, 06:00 CET), with 3 hours 30 minutes planned. Collect remaining launch reward mail before login closes. The reward table's conflicting December 9 mail-expiry rows below remain unresolved; maintenance start is a practical collection limit, not a confirmed unified mail expiry.",
+      "timing_note": "NC confirms December 8/9 maintenance is complete and servers are back online; no exact completion time is published. The earlier login outage was scheduled for December 8 at 11:00 PM CST in Chicago. Both conflicting December 9 mail-expiry rows below have now passed; their discrepancy remains unresolved, and no claim extension is published.",
       "rewards": ["Pet: Pagati plus a choice of one additional pet", "Wishlist chest of potions, scrolls and Resurrection Spiritstones"],
-      "participation": "The published account-creation and login qualification window has closed. Eligible players should open in-game mail and collect remaining pet and Wishlist rewards before the newly scheduled maintenance begins.",
+      "participation": "The published qualification and collection windows have ended. No new login qualification period or mail-claim extension is published. The reward and expiry details below are retained for reference.",
       "details": [
         "Login cutoff: December 1, 23:30 PST (December 2, 1:30 AM CST in Chicago); the same table instead lists December 2, 09:30 CET (2:30 AM CST). Both say before maintenance.",
         "In-game mail expiry: December 8, 23:30 PST (December 9, 1:30 AM CST in Chicago); the same table instead lists December 9, 09:30 CET (2:30 AM CST). This is separate from qualifying by logging in."
@@ -608,7 +608,7 @@
       "details": [
         "Correction: the revised November 25 patch notes say the reward cube does not consume Odyle Energy. The dedicated event page still shows the older \"x Odyle energy\" placeholder.",
         "Coins reset and are removed every Wednesday during scheduled maintenance. The removal table lists December 2, 9 and 16 after maintenance as PST/CET dates. Spend coins before each reset; the exact deletion instants are unpublished and do not extend the overall event window.",
-        "For the December 9 weekly reset, use remaining coins through Event Substance Morphs before game login closes for scheduled maintenance: December 8, 11:00 PM CST in Chicago (December 8, 21:00 PST / December 9, 06:00 CET). Planned downtime is 3 hours 30 minutes. The precise coin deletion instant remains unpublished; the event continues beyond this reset.",
+        "NC confirms December 8/9 maintenance is complete and servers are back online. The published December 9 coin-reset maintenance has passed; the precise coin deletion instant remains unpublished. This does not change the overall event window or separately confirm event activation.",
         "The December 2 patch announces that event coins can no longer go into Server Storage and Bargott's Frenzy timer increases from 8 to 10 minutes. NC now confirms maintenance is complete and servers are online; event activation is not separately confirmed.",
         "Example weekly exchanges: 1 Unique Sync Stone for 500 coins, up to five; 100,000 Abyss Points for 700 coins, once. Each Gear Change Voucher costs 500 coins, up to two of each type.",
         "All event rewards are non-tradable and delivered immediately to inventory. No later reward-claim window is published."
@@ -669,7 +669,7 @@
       "start_date": "2026-12-08",
       "end_date": "2026-12-15",
       "ends_at": "2026-12-16T07:00:00Z",
-      "timing_note": "Announced with the December 8 (PST) / December 9 (CET) update. The exact opening time and recipe availability remain unconfirmed. The recipe is removed December 16 at 1:00 AM CST in Chicago (December 15, 11:00 PM PST / December 16, 08:00 CET).",
+      "timing_note": "Announced with the December 8 (PST) / December 9 (CET) update. NC confirms maintenance is complete and servers are back online; the exact recipe opening time and availability are not separately confirmed. The recipe is removed December 16 at 1:00 AM CST in Chicago (December 15, 11:00 PM PST / December 16, 08:00 CET).",
       "rewards": [
         "Odyle Energy (Bound) converts to 100,000 Kina (Bound)",
         "Small Odyle Energy (Bound) converts to 25,000 Kina (Bound)"
@@ -680,7 +680,7 @@
         "Check that the recipe is available in game; the patch announcement alone does not confirm activation."
       ],
       "source_url": "https://aion2.plaync.com/en-us/board/update/view?articleId=6b18b3763a907c0a3cccdf15",
-      "action_url": "https://aion2.plaync.com/en-us/board/update/view?articleId=6b18b3763a907c0a3cccdf15"
+      "action_url": "https://aion2.plaync.com/en-us/board/notice/view?articleId=6b17f140321f23071b285b5c"
     }
   ]
 }
