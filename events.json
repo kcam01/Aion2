@@ -709,8 +709,8 @@
       "title": "Season 2 Celebration Gift",
       "summary": "Enter SEASON2CELEBRATION in game for nine bound reward types, including an Abyssal Forge Reward Voucher, Sync Stones and pet, skin and material chests.",
       "start_date": "2026-12-11",
-      "end_date": "2027-03-10",
-      "timing_note": "Published redemption window: December 11, 2026 through the March 10, 2027 maintenance. The preview provides calendar dates only, with no exact opening time, maintenance cutoff or timezone. Confirm coupon availability in game; no exact timestamp or separate mail deadline is inferred.",
+      "end_date": "2027-03-09",
+      "timing_note": "Published redemption window: December 11, 2026 through the March 9, 2027 maintenance in PST, as stated in the revised official gift panel. The exact maintenance hour is not published, so the Chicago cutoff cannot yet be determined. Confirm coupon availability in game; no exact timestamp or separate mail deadline is inferred.",
       "rewards": [
         "1 Abyssal Forge Reward Voucher (Bound)",
         "25 Resurrection Spiritstones (Bound)",
@@ -724,7 +724,8 @@
       ],
       "participation": "Enter SEASON2CELEBRATION using the in-game coupon entry. The preview does not specify a per-account limit or separate delivery/collection deadline. All listed items are bound.",
       "details": [
-        "Season 2 is previewed for December 16; the gift redemption window starts earlier, on December 11. The preview is subject to change."
+        "Season 2 is previewed for December 16; the gift redemption window starts earlier, on December 11. The preview is subject to change.",
+        "The revised Season 2 preview specifies March 9, 2027 (PST) for the gift-code cutoff, replacing the earlier March 10 wording without a timezone. This coupon deadline is separate from Season 2 coin usability."
       ],
       "source_url": "https://aion2.plaync.com/en-us/board/notice/view?articleId=6b1c01e04e6662e14249edd3"
     }
