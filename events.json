@@ -155,9 +155,16 @@
       "starts_at": "2026-09-30T13:00:00Z",
       "ends_at": "2026-12-16T06:30:00Z",
       "timing_note": "Both logs close December 15 at 10:30 PM PST (December 16 at 12:30 AM Central). Daily reset is 11:00 PM Pacific, or 1:00 AM the following day in Central time. No separate later claim deadline is published.",
-      "rewards": ["7-day Shugo log: Kina, Soul Crystals, Centuryroot Tokens, Phantasmal Fragments and Abyss Points; day 7 grants 1,000,000 Kina", "14-day Daily log: Life Crystals, Battle Enhance Scrolls, Resurrection Spiritstones, Hidden Cube keys, Skin Chests, Unknown Fissure Challenge Tickets and Odyle Energy"],
+      "rewards": [
+        "7-day Shugo log: Kina, Soul Crystals, Centuryroot Tokens, Phantasmal Fragments and Abyss Points; day 7 grants 1,000,000 Kina",
+        "14-day Daily log: Life Crystals, Battle Enhance Scrolls, Resurrection Spiritstones, Hidden Cube keys, Skin Chests, Unknown Fissure Challenge Tickets and Odyle Energy"
+      ],
       "participation": "Log in and open the in-game Attendance menu to claim each day's reward. Attendance rewards can be claimed once per server, arrive immediately in inventory and cannot be traded. See the official tables for daily quantities.",
-      "source_url": "https://aion2.plaync.com/en-us/eventon/board/event_notice/view?articleId=6abc1b35d8339a6f921097db"
+      "source_url": "https://aion2.plaync.com/en-us/eventon/board/event_notice/view?articleId=6abc1b35d8339a6f921097db",
+      "details": [
+        "NC schedules game login to close December 16 at 12:30 AM CST in Chicago (December 15, 10:30 PM PST / December 16, 07:30 CET), for an estimated 3 hours 30 minutes. Finish before shutdown; the schedule can change. Claim available rewards, complete exchanges and use listed expiring items before login closes. Published item-removal times remain unchanged; maintenance does not create a claim extension."
+      ],
+      "action_url": "https://aion2.plaync.com/en-us/board/notice/view?articleId=6b211db04e6662e14249eed2"
     },
     {
       "id": "launch-rewards-2026",
@@ -197,10 +204,11 @@
         "Each red, yellow or blue Candy Key costs 60 fragments, with one craft of each color per server per week.",
         "Spend event coins before the event closes; the notice says mission rewards are removed after the event period. Rewards arrive immediately in inventory and cannot be traded.",
         "Halloween Candy, Cookies, Candy Key Fragments and Candy Keys are deleted November 4 at 1:00 AM CST, after the scheduled game shutdown. Use them before maintenance.",
-        "The Special Halloween Chest and the listed expiring Spiritstones, dungeon tickets, Shugo Festival Reward Keys and Odyle Energy are deleted December 16 at 1:00 AM Central. Open or use them before removal; this does not extend event participation."
+        "The Special Halloween Chest and the listed expiring Spiritstones, dungeon tickets, Shugo Festival Reward Keys and Odyle Energy are deleted December 16 at 1:00 AM Central. Open or use them before removal; this does not extend event participation.",
+        "NC schedules game login to close December 16 at 12:30 AM CST in Chicago (December 15, 10:30 PM PST / December 16, 07:30 CET), for an estimated 3 hours 30 minutes. Finish before shutdown; the schedule can change. Claim available rewards, complete exchanges and use listed expiring items before login closes. Published item-removal times remain unchanged; maintenance does not create a claim extension."
       ],
       "source_url": "https://steamcommunity.com/games/3393110/announcements/detail/675136064593070926",
-      "action_url": "https://steamcommunity.com/games/3393110/announcements/detail/670631196372238793"
+      "action_url": "https://aion2.plaync.com/en-us/board/notice/view?articleId=6b211db04e6662e14249eed2"
     },
     {
       "id": "conquerors-of-the-abyss-2026",
@@ -229,7 +237,7 @@
       "summary": "Buy weekly Resurrection Spiritstone bundles with Kina to support dungeon challenges.",
       "start_date": "2026-10-20",
       "end_date": "2026-12-15",
-      "timing_note": "The event notice schedules opening after October 20 maintenance in Pacific time, while the patch notes list October 21. European dates are October 21–December 16. Purchases end before December 15 maintenance in Pacific time. Exact event times and opening confirmation are not published; the conflicting opening dates remain unresolved. Item removal is a separate deadline.",
+      "timing_note": "The event notice schedules opening after October 20 maintenance in Pacific time, while patch notes list October 21; the opening-date conflict and unconfirmed activation remain. Purchases close at the December 15 PST / December 16 CET maintenance. NC schedules game login to close December 16 at 12:30 AM CST in Chicago (December 15, 10:30 PM PST / December 16, 07:30 CET), for an estimated 3 hours 30 minutes. Finish before shutdown; the schedule can change. Item removal at 2:00 AM CST is separate and falls during the planned outage.",
       "rewards": [
         "Step 1: 30 Resurrection Spiritstones (Season 1) for 25,000 Kina",
         "Step 2: 30 more Resurrection Spiritstones (Season 1) for 50,000 Kina; weekly limits apply per server"
@@ -239,7 +247,9 @@
         "The event's expiring Resurrection Spiritstones are removed December 16 at 2:00 AM Central (00:00 PST / 09:00 CET). Use them before removal; this is not the event purchase cutoff or a later claim window.",
         "The event notice labels the included items Resurrection Spiritstone (Bound), while the patch notes use Resurrection Spiritstone (Season 1). The notice separately identifies existing permanent bound stones; the event expiry does not imply those permanent stones expire."
       ],
-      "source_url": "https://aion2.plaync.com/en-us/eventon/board/event_notice/view?articleId=50000035"
+      "source_url": "https://aion2.plaync.com/en-us/eventon/board/event_notice/view?articleId=50000035",
+      "ends_at": "2026-12-16T06:30:00Z",
+      "action_url": "https://aion2.plaync.com/en-us/board/notice/view?articleId=6b211db04e6662e14249eed2"
     },
     {
       "id": "graphics-card-giveaway-2026",
@@ -337,7 +347,7 @@
       "start_date": "2026-11-04",
       "end_date": "2026-12-15",
       "confirmed_open": true,
-      "timing_note": "NC extended the Hunt to before December 15 maintenance in Pacific time (December 16 in CET), replacing the November 24/25 cutoff. The new exact closing time is unconfirmed. The November 24 update explicitly covers NA East, NA West, Europe and South America.",
+      "timing_note": "NC extended the Hunt to before December 15 maintenance in Pacific time (December 16 CET), replacing the November 24/25 cutoff. NC schedules game login to close December 16 at 12:30 AM CST in Chicago (December 15, 10:30 PM PST / December 16, 07:30 CET), for an estimated 3 hours 30 minutes. Finish before shutdown; the schedule can change. Complete qualifying clears beforehand. The November 24 update covers NA East, NA West, Europe and South America; December 22 title delivery remains date-only.",
       "rewards": [
         "First hard-mode party per region: The First to Slay Ludra",
         "Hard-mode parties 2–5 per region: Ludra's Conqueror",
@@ -352,7 +362,8 @@
         "NC has removed teams containing an RMT participant from the Ludra Hall of Fame in every region; the remaining Hall of Fame teams are final. This is separate from Hunt rankings: Hunt title spots remain open, and results will be revealed after the event ends and teams are cleared of RMT usage."
       ],
       "source_url": "https://aion2.plaync.com/en-us/board/notice/view?articleId=6b079e1563dd78f52230e0fe",
-      "action_url": "https://aion2.plaync.com/en-us/eventon/board/event_notice/view?articleId=50000049"
+      "action_url": "https://aion2.plaync.com/en-us/board/notice/view?articleId=6b211db04e6662e14249eed2",
+      "ends_at": "2026-12-16T06:30:00Z"
     },
     {
       "id": "ludra-outfit-contest-2026",
@@ -419,10 +430,11 @@
       "details": [
         "The 28-day track is a separate attendance log from the earlier launch and Halloween attendance campaigns.",
         "Event Odyle Energy, Unknown Fissure Challenge Tickets and Content Usage Ticket Selection Chests are removed December 16 at 2:00 AM CST in Chicago (12:00 AM PST). Use them before removal; this is not the participation cutoff or an extended claim window.",
-        "The closing dates and weekday labels in the notice disagree. Confirm the displayed in-game deadline; do not assume the later date is guaranteed."
+        "The closing dates and weekday labels in the notice disagree. Confirm the displayed in-game deadline; do not assume the later date is guaranteed.",
+        "NC schedules game login to close December 16 at 12:30 AM CST in Chicago (December 15, 10:30 PM PST / December 16, 07:30 CET), for an estimated 3 hours 30 minutes. Finish before shutdown; the schedule can change. Claim available rewards, complete exchanges and use listed expiring items before login closes. Published item-removal times remain unchanged; maintenance does not create a claim extension."
       ],
       "source_url": "https://aion2.plaync.com/en-us/eventon/board/event_notice/view?articleId=50000042",
-      "action_url": "https://aion2.plaync.com/en-us/board/notice/view?articleId=6b0ea8b04d404d0c154209bb"
+      "action_url": "https://aion2.plaync.com/en-us/board/notice/view?articleId=6b211db04e6662e14249eed2"
     },
     {
       "id": "prelude-to-flight-daeva-pass-2026",
@@ -442,10 +454,12 @@
         "Earn up to 15,000 Pass EXP per character per week. Rewards progress through level 50, followed by repeatable rewards. Missions include defeating monsters, gathering, crafting, dungeon clears and gear actions.",
         "The notice gives December 15 PST maintenance for Season 1 coin use and the Pass Shop. It also gives that date for reward claims, conflicting with the earlier December 1/2 claim cutoff. Confirm the in-game deadline and do not assume the later claim date is guaranteed.",
         "Small Odyle Energy, Unknown Fissure Challenge Tickets and Nightmare Dungeon Challenge Tickets from this pass are removed December 16 at 2:00 AM CST in Chicago (12:00 AM PST). Item removal is separate from pass participation, reward claims and coin use.",
-        "Season 2 preview (December 11): unclaimed Daeva Pass rewards will arrive by mail in Season 2. Oath Coins and Daeva Pass Shop Coins reset; spend them before December 16. Items with expiry dates still expire as scheduled. No exact reset, mail delivery or mail-claim deadline is provided."
+        "Season 2 preview (December 11): unclaimed Daeva Pass rewards will arrive by mail in Season 2. Oath Coins and Daeva Pass Shop Coins reset; spend them before December 16. Items with expiry dates still expire as scheduled. No exact reset, mail delivery or mail-claim deadline is provided.",
+        "NC schedules game login to close December 16 at 12:30 AM CST in Chicago (December 15, 10:30 PM PST / December 16, 07:30 CET), for an estimated 3 hours 30 minutes. Finish before shutdown; the schedule can change. Claim available rewards, complete exchanges and use listed expiring items before login closes. Published item-removal times remain unchanged; maintenance does not create a claim extension.",
+        "The notice ties Season 1 coin use and the Pass Shop to this maintenance. Spend those coins before 12:30 AM CST. Conflicting direct-claim dates remain unresolved; claim any currently available rewards before shutdown. The Season 2 mail-delivery promise does not establish a delivery or mail-claim deadline."
       ],
       "source_url": "https://aion2.plaync.com/en-us/board/notice/view?articleId=6acf216828c7452635072d9c",
-      "action_url": "https://aion2.plaync.com/en-us/board/notice/view?articleId=6b1c01e04e6662e14249edd3"
+      "action_url": "https://aion2.plaync.com/en-us/board/notice/view?articleId=6b211db04e6662e14249eed2"
     },
     {
       "id": "global-halloween-drops-2026",
@@ -566,10 +580,11 @@
       "participation": "When the event is available, open In-game menu > Attendance and claim the daily reward. Rewards are once per server, non-tradable and immediately delivered to inventory. The published daily reset is 12:00 AM PST / 09:00 CET, or 2:00 AM CST in Chicago.",
       "details": [
         "Two official end-date pairs are retained above. Check the in-game deadline and plan around the earlier published closing date until NC clarifies.",
-        "This is a separate track from Atreia's Call and the earlier launch attendance rewards."
+        "This is a separate track from Atreia's Call and the earlier launch attendance rewards.",
+        "NC schedules game login to close December 16 at 12:30 AM CST in Chicago (December 15, 10:30 PM PST / December 16, 07:30 CET), for an estimated 3 hours 30 minutes. Finish before shutdown; the schedule can change. This is the earlier closing date stated in the patch notes; the event page still gives December 16 PST / December 17 CET. The conflict remains unresolved, so claim available attendance rewards before shutdown and do not assume the later date is guaranteed."
       ],
       "source_url": "https://aion2.plaync.com/en-us/eventon/board/event_notice/view?articleId=50000062",
-      "action_url": "https://aion2.plaync.com/en-us/board/update/view?articleId=6b0695806b68bef8bae9148e"
+      "action_url": "https://aion2.plaync.com/en-us/board/notice/view?articleId=6b211db04e6662e14249eed2"
     },
     {
       "id": "bountiful-feast-of-thanks-2026",
@@ -578,7 +593,7 @@
       "summary": "Complete missions on a 20-level event pass. NC lists the Basic and Premium tracks at 100 Kina each, once per server.",
       "start_date": "2026-11-25",
       "end_date": "2026-12-15",
-      "timing_note": "Scheduled after November 25 maintenance through before December 15 maintenance (PST) / December 16 (CET). The event page and patch notes agree. Exact opening, closing and activation remain unconfirmed; no later claim deadline is published.",
+      "timing_note": "The event page and patch notes agree on closing before December 15 PST / December 16 CET maintenance. NC schedules game login to close December 16 at 12:30 AM CST in Chicago (December 15, 10:30 PM PST / December 16, 07:30 CET), for an estimated 3 hours 30 minutes. Finish before shutdown; the schedule can change. Claim available pass rewards before maintenance. Opening and activation remain unconfirmed; no separate later claim deadline is published.",
       "rewards": [
         "Basic: Resurrection Spiritstone (Bound) at each level",
         "Premium highlights: Growth Pet Chests, Soul Codex: Reset, Centuryroot Tokens, Skin Chests and Nightmare Dungeon Challenge Tickets",
@@ -591,7 +606,8 @@
         "Rewards are non-tradable and arrive immediately in inventory."
       ],
       "source_url": "https://aion2.plaync.com/en-us/eventon/board/event_notice/view?articleId=50000066",
-      "action_url": "https://aion2.plaync.com/en-us/board/update/view?articleId=6b0695806b68bef8bae9148e"
+      "action_url": "https://aion2.plaync.com/en-us/board/notice/view?articleId=6b211db04e6662e14249eed2",
+      "ends_at": "2026-12-16T06:30:00Z"
     },
     {
       "id": "november-25-raid-event-2026",
@@ -600,7 +616,7 @@
       "summary": "A scheduled Sanctuary event with normalized stats: defeat Bargott and exchange event coins for progression rewards.",
       "start_date": "2026-11-25",
       "end_date": "2026-12-15",
-      "timing_note": "Scheduled after November 25 maintenance through before December 15 maintenance (PST) / December 16 (CET). Exact event times and activation remain unconfirmed. Coin deletion dates are published separately and do not extend participation.",
+      "timing_note": "Participation closes before December 15 PST / December 16 CET maintenance. NC schedules game login to close December 16 at 12:30 AM CST in Chicago (December 15, 10:30 PM PST / December 16, 07:30 CET), for an estimated 3 hours 30 minutes. Finish before shutdown; the schedule can change. Complete runs and spend event coins beforehand. The exact coin deletion instant remains unpublished; the coin-removal table does not extend participation. Event activation is not separately confirmed.",
       "rewards": [
         "5,000 Corroded Decontamination Facility Coins from the reward cube after defeating Bargott",
         "Coin exchanges include Fire Temple and Ferocious Horn Den Gear Change Vouchers, Unique Sync Stones, Abyss Points, Revelation Philosopher's Stones, Wrathful Material Selection Chests, Radiant Odyle and Soul Crystals"
@@ -615,7 +631,8 @@
         "All event rewards are non-tradable and delivered immediately to inventory. No later reward-claim window is published."
       ],
       "source_url": "https://aion2.plaync.com/en-us/eventon/board/event_notice/view?articleId=6b069580e01c11ad96d82865",
-      "action_url": "https://aion2.plaync.com/en-us/board/notice/view?articleId=6b17f140321f23071b285b5c"
+      "action_url": "https://aion2.plaync.com/en-us/board/notice/view?articleId=6b211db04e6662e14249eed2",
+      "ends_at": "2026-12-16T06:30:00Z"
     },
     {
       "id": "atreias-winter-welcome-2026",
@@ -624,7 +641,7 @@
       "summary": "Visit Snowman merchants for progression items, find Hidden Cubes more often and open more Expedition/Transcendence reward cubes during the published event window.",
       "start_date": "2026-12-02",
       "end_date": "2026-12-15",
-      "timing_note": "Scheduled after December 2 maintenance through before December 15 maintenance (PST) / December 16 (CET). Exact event times remain unconfirmed. NC now confirms December 2 maintenance is complete and servers are online. Event activation is not separately confirmed; check in game.",
+      "timing_note": "Scheduled after December 2 maintenance through before December 15 PST / December 16 CET maintenance. NC schedules game login to close December 16 at 12:30 AM CST in Chicago (December 15, 10:30 PM PST / December 16, 07:30 CET), for an estimated 3 hours 30 minutes. Finish before shutdown; the schedule can change. Finish Snowman purchases and event activities beforehand. Exact opening and event activation are not separately confirmed.",
       "rewards": [
         "Level 45+ Snowman merchant: each offer costs 1,216 Kina, with weekly purchase limits per server",
         "Wrathful Material Selection Chest x1, Unique Sync Stone x1, 6,000 Phantasmal Fragments, 15,000 Oath Coins, Rare Theostone Selection Chest x1, Radiant Odyle x1, Intermediate Manastone x1 or Intermediate Soulstone x1",
@@ -638,7 +655,8 @@
         "Rewards are non-tradable and delivered immediately to inventory. No later reward-claim window is published."
       ],
       "source_url": "https://aion2.plaync.com/en-us/eventon/board/event_notice/view?articleId=6b0fd000aeebab965ff06b84",
-      "action_url": "https://aion2.plaync.com/en-us/board/notice/view?articleId=6b0ea8b04d404d0c154209bb"
+      "action_url": "https://aion2.plaync.com/en-us/board/notice/view?articleId=6b211db04e6662e14249eed2",
+      "ends_at": "2026-12-16T06:30:00Z"
     },
     {
       "id": "pledge-of-dawn-daeva-pass-2026",
@@ -647,7 +665,7 @@
       "summary": "Free Basic missions and optional 500-Quna Premium. NC now says unclaimed Daeva Pass rewards will arrive by mail in Season 2; spend Season 1 coins before the reset.",
       "start_date": "2026-12-02",
       "end_date": "2026-12-15",
-      "timing_note": "Scheduled after December 2 maintenance through before December 15 maintenance (PST) / December 16 (CET). Exact event times remain unconfirmed. The pass notice ends purchases, missions, direct reward claims, Season 1 coin use and the Pass Shop at that December 15/16 maintenance; the exact cutoff is unpublished. The December 11 Season 2 preview adds that unclaimed Daeva Pass rewards will arrive by mail in Season 2, with no exact delivery time or mail expiry. NC now confirms December 2 maintenance is complete and servers are online. Event activation is not separately confirmed; check in game.",
+      "timing_note": "Purchases, missions, direct reward claims, Season 1 coin use and the Pass Shop end at the December 15 PST / December 16 CET maintenance. NC schedules game login to close December 16 at 12:30 AM CST in Chicago (December 15, 10:30 PM PST / December 16, 07:30 CET), for an estimated 3 hours 30 minutes. Finish before shutdown; the schedule can change. The Season 2 preview says unclaimed Daeva Pass rewards will arrive by mail in Season 2; exact delivery and mail expiry remain unpublished. The 1:00 AM CST item removal is unchanged and falls during the planned outage. Opening and activation are not separately confirmed.",
       "rewards": [
         "Basic: Small Odyle Energy, Unknown Fissure and Nightmare Dungeon Challenge Tickets, Battle Enhance Scrolls and Resurrection Spiritstones (Bound)",
         "Optional Premium: Odyle Energy and larger consumable quantities, plus 20 Battle Enhance Scrolls (Bound) on purchase",
@@ -660,7 +678,8 @@
         "Small Odyle Energy, Odyle Energy, Unknown Fissure Challenge Tickets and Nightmare Dungeon Challenge Tickets from this pass are removed December 16 at 1:00 AM CST in Chicago (December 15, 11:00 PM PST / December 16, 08:00 CET). Use these items before removal. This is separate from the maintenance-based claim cutoff."
       ],
       "source_url": "https://aion2.plaync.com/en-us/board/notice/view?articleId=6b0fd0004d404d0c15420ab9",
-      "action_url": "https://aion2.plaync.com/en-us/board/notice/view?articleId=6b1c01e04e6662e14249edd3"
+      "action_url": "https://aion2.plaync.com/en-us/board/notice/view?articleId=6b211db04e6662e14249eed2",
+      "ends_at": "2026-12-16T06:30:00Z"
     },
     {
       "id": "odyle-energy-kina-conversion-2026",
@@ -678,10 +697,11 @@
       "participation": "Once available, find the Odyle Energy conversion recipe in Substance Morphs. Choose whether to exchange eligible bound energy items for bound Kina, and complete any exchanges before the recipe is removed.",
       "details": [
         "The confirmed cutoff is for using the conversion recipe. No separate reward-claim window is published.",
-        "Check that the recipe is available in game; the patch announcement alone does not confirm activation."
+        "Check that the recipe is available in game; the patch announcement alone does not confirm activation.",
+        "NC schedules game login to close December 16 at 12:30 AM CST in Chicago (December 15, 10:30 PM PST / December 16, 07:30 CET), for an estimated 3 hours 30 minutes. Finish before shutdown; the schedule can change. Claim available rewards, complete exchanges and use listed expiring items before login closes. Published item-removal times remain unchanged; maintenance does not create a claim extension."
       ],
       "source_url": "https://aion2.plaync.com/en-us/board/update/view?articleId=6b18b3763a907c0a3cccdf15",
-      "action_url": "https://aion2.plaync.com/en-us/board/notice/view?articleId=6b17f140321f23071b285b5c"
+      "action_url": "https://aion2.plaync.com/en-us/board/notice/view?articleId=6b211db04e6662e14249eed2"
     },
     {
       "id": "season-2-celebration-gift-2026",
