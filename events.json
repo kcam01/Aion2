@@ -774,15 +774,15 @@
       "end_date": "2026-12-30",
       "timing_note": "Scheduled after maintenance. The December 16 patch says December 15 PST / December 16 CET; the dedicated article says December 16 using PT/CT labels. These opening-date differences remain unresolved. Activation and the exact opening time are unconfirmed. Ends before December 29 PT / December 30 CT maintenance; the patch uses December 29 PST / December 30 CET. No exact cutoff or separate reward-claim deadline is published.",
       "rewards": [
-        "Velvety Winter Suit (Skin: Set) (Bound); called Santa Outfit in the patch notes",
+        "Velvety Winter Suit (Skin: Set) (Bound)",
         "Emote: Jingle Bells (Bound)",
-        "Title: 2026 Winter Welcome; called Happy Holidays 2026 in the patch notes",
+        "Title: 2026 Winter Welcome",
         "Holiday cookies, lollipops, Battle Enhance Scrolls and fireworks"
       ],
       "participation": "Once available, find Strange Old Man and Santaru at Dawn Legion Base (Elyos) or the Altgard hub labeled Safe Haven in the event article and Fugitive's Village in the patch. Complete Ho-Ho-Holiday Helper, A Part of the Stage and A Jolly Winter's Dance. Level 10+; each quest is once per character.",
       "details": [
         "Learn Jingle Bells, then perform an action on a holiday stage. Stages are also listed at Zumion Village and Nornir Assembly.",
-        "Reward and location translations differ between the two official sources; the NPC and quest names above help identify them in game. Rewards go directly to inventory and cannot be traded."
+        "The patch and event article now agree on the outfit and title names. Location translations still differ; the NPC and quest names above help identify them in game. Rewards go directly to inventory and cannot be traded."
       ],
       "source_url": "https://aion2.plaync.com/en-us/eventon/board/event_notice/view?articleId=6b222fe81661b6444b4d89b8",
       "action_url": "https://aion2.plaync.com/en-us/board/update/view?articleId=6b224500b91033e0fd9468f2"
@@ -823,7 +823,7 @@
         "Pom-Pom Hat Snowman (Skin: Shoulder) (Bound): 400 Festival Coins, once per server",
         "Odyle Energy, Shugo Festival Reward Keys, challenge tickets, Soul Crystals and consumables"
       ],
-      "participation": "Once available, participate in Nyerk Shooter and the game called On Thin Ice in the event article / Watch Your Step in the patch, claim the festival rewards, then spend Festival Coins in Shugo Festival Shop > Event.",
+      "participation": "Once available, participate in Nyerk Shooter and On Thin Ice, claim the festival rewards, then spend Festival Coins in Shugo Festival Shop > Event.",
       "details": [
         "Festival Coins are removed after January 6 maintenance; spend them before the event closes.",
         "The article lists deletion after March 10 maintenance for event Odyle Energy, Shugo Festival Reward Keys, Nightmare/Unknown Fissure/Ascension Trial Challenge Tickets and Resurrection Spiritstones. Item-use dates do not extend the event shop.",
