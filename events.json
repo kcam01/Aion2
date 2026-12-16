@@ -491,19 +491,19 @@
       "id": "abyss-points-boost-2026",
       "kind": "in-game",
       "title": "Abyss Points Boost",
-      "summary": "A scheduled triple-points boost for Outer Abyss monster drops and two Battlefield Victory reward sources.",
+      "summary": "The Season 2 patch schedules the Outer Abyss triple-points event to end, while increased battleground participation and victory rewards continue.",
       "start_date": "2026-11-17",
       "end_date": "2026-12-16",
-      "timing_note": "Both sources list after November 17 maintenance to before December 16 maintenance (PST). For CET, the patch notes say November 18 to December 17, while the event page says November 17 to December 17. The CET opening date conflicts; exact times and activation remain unconfirmed, and maintenance notices also disagree on completion.",
+      "timing_note": "Earlier notices gave before December 16 PST / December 17 CET maintenance. The December 16 patch now says the Outer Abyss 3x event will end with Season 2, but increased battleground participation and victory rewards remain. These sources do not establish a revised common cutoff or an exact end time; the historical dates are retained. Maintenance completion is not yet verified.",
       "rewards": [
-        "3× Abyss Points from Outer Abyss monster drops",
-        "3× Abyss Points from Battlefield Victory Participation Rewards",
-        "3× Abyss Points from Battlefield Victory Mission Rewards"
+        "Outer Abyss monster-drop 3x boost: scheduled to end with the Season 2 update",
+        "Increased battleground participation and victory rewards: stated to remain; the new patch does not give a revised multiplier or end date"
       ],
-      "participation": "During the event window, defeat Outer Abyss monsters or earn the listed Battlefield Victory rewards. Abyss Point acquisition limits remain unchanged; Outer Abyss PvP points are excluded.",
-      "source_url": "https://aion2.plaync.com/en-us/board/update/view?articleId=6afd5b00ebccad0e4b5bad8b",
+      "participation": "Do not assume Outer Abyss monster drops still receive the event boost after the Season 2 update. Check battleground reward details in game; the patch keeps increased participation and victory rewards without publishing a new campaign window.",
+      "source_url": "https://aion2.plaync.com/en-us/board/update/view?articleId=6b224500b91033e0fd9468f2",
       "details": [
-        "This event does not publish a separate reward claim deadline."
+        "The December 16 patch treats Outer Abyss and battleground rewards differently. The earlier single event date must not be read as a new deadline for the continuing battleground increases.",
+        "No separate claim deadline is published. Earlier Outer Abyss PvP exclusions and acquisition limits were not expanded by this event update."
       ],
       "action_url": "https://aion2.plaync.com/en-us/eventon/board/event_notice/view?articleId=6afd5b00ebccad0e4b5bad90"
     },
@@ -746,6 +746,260 @@
         "No separate reward delivery, in-game mail or claim deadline is published. The redemption cutoff is maintenance-based, not an exact timestamp."
       ],
       "source_url": "https://steamcommunity.com/games/3393110/announcements/detail/670636273800579325"
+    },
+    {
+      "id": "blessings-upon-atreia-2026",
+      "kind": "in-game",
+      "title": "Blessings upon Atreia",
+      "summary": "Speak to a holiday messenger for a one-hour PvE buff; Hidden Cubes gain holiday gift-box visuals and sounds.",
+      "start_date": "2026-12-16",
+      "end_date": "2026-12-30",
+      "timing_note": "Scheduled after maintenance. The December 16 patch says December 15 PST / December 16 CET; the dedicated article says December 16 using PT/CT labels. These opening-date differences remain unresolved. Activation and the exact opening time are unconfirmed. Ends before December 29 PT / December 30 CT maintenance in the event article, matching the patch's December 29 PST / December 30 CET dates. No exact cutoff or later claim window is published.",
+      "rewards": [
+        "Holiday Blessing: +25 PvE Attack and +50 PvE Accuracy for 60 minutes"
+      ],
+      "participation": "Once available, speak to Messenger of Holiday Blessings in Verteron at Dawn Legion Base or Zumion Village, or Altgard at Fugitive Village or Nornir Assembly. Listen for the seasonal Hidden Cube sounds.",
+      "details": [
+        "The holiday appearance does not establish that the earlier increased Hidden Cube spawn rate or Large Hidden Cube event continues. The Season 2 patch schedules both of those earlier boosts to end."
+      ],
+      "source_url": "https://aion2.plaync.com/en-us/eventon/board/event_notice/view?articleId=6b222fe84e6662e14249ef23",
+      "action_url": "https://aion2.plaync.com/en-us/board/update/view?articleId=6b224500b91033e0fd9468f2"
+    },
+    {
+      "id": "santa-for-a-day-2026",
+      "kind": "in-game",
+      "title": "Santa for a Day",
+      "summary": "Level 10+ holiday quests award an outfit skin, Jingle Bells emote and winter title, once per character.",
+      "start_date": "2026-12-16",
+      "end_date": "2026-12-30",
+      "timing_note": "Scheduled after maintenance. The December 16 patch says December 15 PST / December 16 CET; the dedicated article says December 16 using PT/CT labels. These opening-date differences remain unresolved. Activation and the exact opening time are unconfirmed. Ends before December 29 PT / December 30 CT maintenance; the patch uses December 29 PST / December 30 CET. No exact cutoff or separate reward-claim deadline is published.",
+      "rewards": [
+        "Velvety Winter Suit (Skin: Set) (Bound); called Santa Outfit in the patch notes",
+        "Emote: Jingle Bells (Bound)",
+        "Title: 2026 Winter Welcome; called Happy Holidays 2026 in the patch notes",
+        "Holiday cookies, lollipops, Battle Enhance Scrolls and fireworks"
+      ],
+      "participation": "Once available, find Strange Old Man and Santaru at Dawn Legion Base (Elyos) or the Altgard hub labeled Safe Haven in the event article and Fugitive's Village in the patch. Complete Ho-Ho-Holiday Helper, A Part of the Stage and A Jolly Winter's Dance. Level 10+; each quest is once per character.",
+      "details": [
+        "Learn Jingle Bells, then perform an action on a holiday stage. Stages are also listed at Zumion Village and Nornir Assembly.",
+        "Reward and location translations differ between the two official sources; the NPC and quest names above help identify them in game. Rewards go directly to inventory and cannot be traded."
+      ],
+      "source_url": "https://aion2.plaync.com/en-us/eventon/board/event_notice/view?articleId=6b222fe81661b6444b4d89b8",
+      "action_url": "https://aion2.plaync.com/en-us/board/update/view?articleId=6b224500b91033e0fd9468f2"
+    },
+    {
+      "id": "winters-blessing-2026",
+      "kind": "in-game",
+      "title": "Winter's Blessing",
+      "summary": "Earn Festive Bells through attendance and season missions, exchange them for holiday rewards, and craft keys for village gift boxes.",
+      "start_date": "2026-12-16",
+      "end_date": "2026-12-30",
+      "timing_note": "Scheduled after maintenance. The December 16 patch says December 15 PST / December 16 CET; the dedicated article says December 16 using PT/CT labels. These opening-date differences remain unresolved. Activation and the exact opening time are unconfirmed. The event article ends before December 30 maintenance labeled PST/CET, while the patch says December 29 PST / December 30 CET. Do not rely on the later Pacific date; the exact cutoff is unknown.",
+      "rewards": [
+        "Happy Holidays attendance: 100 Festive Bells per day for seven days",
+        "Jolly Winter Beard facewear: 250 Festive Bells, once per server",
+        "Shop highlights: Wrath materials, Sync Stones, Skin Chests and dungeon tickets",
+        "Village gift-box reward list includes Growth Pet Chests, Radiant Odyle and upgrade materials"
+      ],
+      "participation": "Once available, use Menu > Attendance and Season Missions > Event. Exchange Festive Bells at village event merchants; the patch requires level 10 for purchases. Five Snowflake Crystals craft a gift-box key for Zumion Village or Nornir Assembly.",
+      "details": [
+        "The event article says attendance resets at midnight without a timezone; the patch notes say 23:00 PST / 08:00 CET. Check the in-game Attendance reset rather than assuming these agree.",
+        "Gift-key crafting limits conflict: the event article says two per server, while the patch says two per server per week. Confirm the limit in game.",
+        "Use Festive Bells, Snowflake Crystals and event keys before the event ends; they are deleted after December 30 maintenance. This does not extend shop participation.",
+        "Listed item deletion dates: Odyle Energy and Lower/Outer Abyss Rift Stones after January 13, 2027 maintenance; fireworks, cookies and lollipops after January 6; Resurrection Spiritstones and listed challenge tickets after March 10. No exact deletion hours or separate claim deadline are supplied."
+      ],
+      "source_url": "https://aion2.plaync.com/en-us/eventon/board/event_notice/view?articleId=6b222fe84e6662e14249ef27",
+      "action_url": "https://aion2.plaync.com/en-us/board/update/view?articleId=6b224500b91033e0fd9468f2"
+    },
+    {
+      "id": "winter-festival-in-atreia-2026",
+      "kind": "in-game",
+      "title": "Winter Festival in Atreia",
+      "summary": "Earn Festival Coins from the new Shugo Festival games and exchange them for a snowman shoulder skin and useful items.",
+      "start_date": "2026-12-16",
+      "end_date": "2027-01-06",
+      "timing_note": "Scheduled after maintenance. The December 16 patch says December 15 PST / December 16 CET; the dedicated article says December 16 using PT/CT labels. These opening-date differences remain unresolved. Activation and the exact opening time are unconfirmed. Ends before January 5 PT / January 6 CT maintenance; the patch uses January 5 PST / January 6 CET. Exact cutoff is unpublished.",
+      "rewards": [
+        "Pom-Pom Hat Snowman (Skin: Shoulder) (Bound): 400 Festival Coins, once per server",
+        "Odyle Energy, Shugo Festival Reward Keys, challenge tickets, Soul Crystals and consumables"
+      ],
+      "participation": "Once available, participate in Nyerk Shooter and the game called On Thin Ice in the event article / Watch Your Step in the patch, claim the festival rewards, then spend Festival Coins in Shugo Festival Shop > Event.",
+      "details": [
+        "Festival Coins are removed after January 6 maintenance; spend them before the event closes.",
+        "The article lists deletion after March 10 maintenance for event Odyle Energy, Shugo Festival Reward Keys, Nightmare/Unknown Fissure/Ascension Trial Challenge Tickets and Resurrection Spiritstones. Item-use dates do not extend the event shop.",
+        "Rewards are untradeable and delivered immediately to inventory. No separate claim deadline is published."
+      ],
+      "source_url": "https://aion2.plaync.com/en-us/eventon/board/event_notice/view?articleId=6b222fe8b91033e0fd94684a",
+      "action_url": "https://aion2.plaync.com/en-us/board/update/view?articleId=6b224500b91033e0fd9468f2"
+    },
+    {
+      "id": "season-2-celebration-attendance-2026",
+      "kind": "in-game",
+      "title": "Season 2 Celebration: 7-day attendance",
+      "summary": "A seven-day attendance track offers Kina, Abyss Points, tokens, fragments, Soul Crystals and Sync Stones.",
+      "start_date": "2026-12-16",
+      "end_date": "2027-03-10",
+      "timing_note": "Scheduled after maintenance. The December 16 patch says December 15 PST / December 16 CET; the dedicated article says December 16 using PT/CT labels. These opening-date differences remain unresolved. Activation and the exact opening time are unconfirmed. Ends before March 9 PT / March 10 CT maintenance; the patch uses March 9 PST / March 10 CET. No exact cutoff or separate claim deadline is confirmed.",
+      "rewards": [
+        "Days 2 and 4: 500,000 and 1,000,000 Kina (Bound)",
+        "Day 6: 20,000 Abyss Points; day 7: five Sync Stones (Unique) (Bound) in the event article",
+        "Day 1: 5,000 Centuryroot Tokens; day 3: 5,000 Phantasmal Fragments; day 5: 5,000 Soul Crystals (Bound)"
+      ],
+      "participation": "Once available, open Menu > Attendance and claim the daily reward. Rewards are once per server, untradeable and delivered immediately to inventory.",
+      "details": [
+        "The event article says attendance resets at midnight without a timezone; the patch notes say 23:00 PST / 08:00 CET. Check the in-game Attendance reset rather than assuming these agree.",
+        "The patch calls the final reward Sync Stone (Bound) without the Unique grade specified in the dedicated event article."
+      ],
+      "source_url": "https://aion2.plaync.com/en-us/eventon/board/event_notice/view?articleId=6b222fe81661b6444b4d89bb",
+      "action_url": "https://aion2.plaync.com/en-us/board/update/view?articleId=6b224500b91033e0fd9468f2"
+    },
+    {
+      "id": "record-of-second-journey-2026",
+      "kind": "in-game",
+      "title": "Record of Second Journey: 28-day attendance",
+      "summary": "Complete a 28-day attendance track for ticket-selection chests, Soul Crystals and consumables.",
+      "start_date": "2026-12-16",
+      "end_date": "2027-01-20",
+      "timing_note": "Scheduled after maintenance. The December 16 patch says December 15 PST / December 16 CET; the dedicated article says December 16 using PT/CT labels. These opening-date differences remain unresolved. Activation and the exact opening time are unconfirmed. Ends before January 19 PT / January 20 CT maintenance; the patch uses January 19 PST / January 20 CET. Exact cutoff is unpublished.",
+      "rewards": [
+        "Content Usage Ticket Selection Chests on days 7, 10, 14, 21, 24 and 28",
+        "2,000 Soul Crystals (Bound) on days 6, 13, 20 and 27",
+        "Other days: Resurrection Spiritstones, food, Soul Codex: Reset, Life Crystals, Battle Enhance Scrolls and Unknown Fissure tickets"
+      ],
+      "participation": "Once available, open Menu > Attendance. Rewards can be claimed once per server and are immediately delivered to inventory; all are untradeable.",
+      "details": [
+        "The event article says attendance resets at midnight without a timezone; the patch notes say 23:00 PST / 08:00 CET. Check the in-game Attendance reset rather than assuming these agree.",
+        "Content Usage Ticket Selection Chests are deleted after March 10, 2027 maintenance. This later item-use date does not extend attendance or establish a separate claim window."
+      ],
+      "source_url": "https://aion2.plaync.com/en-us/eventon/board/event_notice/view?articleId=6b222fe8b91033e0fd94684c",
+      "action_url": "https://aion2.plaync.com/en-us/board/update/view?articleId=6b224500b91033e0fd9468f2"
+    },
+    {
+      "id": "a-joyous-winter-2026",
+      "kind": "in-game",
+      "title": "A Joyous Winter: 14-day attendance",
+      "summary": "Log in for a 14-day attendance track featuring reindeer facewear and a snowman mask.",
+      "start_date": "2026-12-16",
+      "end_date": "2027-01-06",
+      "timing_note": "Scheduled after maintenance. The December 16 patch says December 15 PST / December 16 CET; the dedicated article says December 16 using PT/CT labels. These opening-date differences remain unresolved. Activation and the exact opening time are unconfirmed. The event article ends before January 6, 2027 maintenance labeled PST/CET; the patch says January 5 PST / January 6 CET. Preserve both dates and do not assume the later Pacific deadline. Exact cutoff is unconfirmed.",
+      "rewards": [
+        "Day 9: Mustache Reindeer Nose facewear, called Mustachioed Rudolph Nose in the patch",
+        "Day 10: Snowman Mask",
+        "Other days: Resurrection Spiritstones, Life Crystals, Battle Enhance Scrolls, Hidden Cube keys, food and Soul Crystals"
+      ],
+      "participation": "Once available, claim daily rewards in Menu > Attendance. Rewards are once per server, untradeable and delivered directly to inventory.",
+      "details": [
+        "The event article says attendance resets at midnight without a timezone; the patch notes say 23:00 PST / 08:00 CET. Check the in-game Attendance reset rather than assuming these agree.",
+        "The event Resurrection Spiritstones are deleted after March 10, 2027 maintenance. That is an item-use limit, not an extension to attendance or claiming."
+      ],
+      "source_url": "https://aion2.plaync.com/en-us/eventon/board/event_notice/view?articleId=6b222fe84e6662e14249ef2a",
+      "action_url": "https://aion2.plaync.com/en-us/board/update/view?articleId=6b224500b91033e0fd9468f2"
+    },
+    {
+      "id": "season-2-growth-support-2026",
+      "kind": "in-game",
+      "title": "Season 2 Growth Support",
+      "summary": "Three once-per-account support programs offer gear, Arcana, express vouchers and growth materials; premium rewards cost 100,000 Kina per program.",
+      "start_date": "2026-12-16",
+      "end_date": "2027-03-10",
+      "timing_note": "Scheduled after maintenance. The December 16 patch says December 15 PST / December 16 CET; the dedicated article says December 16 using PT/CT labels. These opening-date differences remain unresolved. Activation and the exact opening time are unconfirmed. The patch explicitly lists program expiry at March 10, 2027, 16:00 KST: March 10 at 1:00 AM CST in Chicago. Activation and coin sales separately end before March 9 PT / March 10 CT maintenance, whose exact hour is unpublished; that may require finishing earlier.",
+      "rewards": [
+        "Exciting First Step: gear, Arcana and Genus Insight growth vouchers through missions",
+        "Taking Flight: ticket, pet, skin and Soul Crystal rewards",
+        "Slow But Steady: higher-level materials including Heroic Transfer/Amplify Stones"
+      ],
+      "participation": "Once available, obtain complimentary activation coins from Shop > Event, then use Menu > Growth Support (Ctrl+H). Exciting First Step requires level 10; Taking Flight requires level 45; Slow But Steady requires level 45 and active Membership. Each program is once per account. Basic rewards are available through missions; activating Premium costs 100,000 Kina per program.",
+      "details": [
+        "Coins, event Resurrection Spiritstones and Small Odyle Energy of Gratitude are listed for deletion after March 10 maintenance. Item deletion does not extend activation or missions.",
+        "Separate New Daeva benefits require an account created after November 25. The event article gives up to 84 days after activation with combat-power and gear-level limits. The patch and event article differ on threshold wording and party-reward triggers; check the in-game Sprout Badge and reward rules."
+      ],
+      "source_url": "https://aion2.plaync.com/en-us/eventon/board/event_notice/view?articleId=6b222fe8b91033e0fd94684e",
+      "action_url": "https://aion2.plaync.com/en-us/board/update/view?articleId=6b224500b91033e0fd9468f2",
+      "ends_at": "2027-03-10T07:00:00Z"
+    },
+    {
+      "id": "new-tide-daeva-pass-2026",
+      "kind": "in-game",
+      "title": "Daeva Pass: New Tide",
+      "summary": "A free 100-level Basic pass and optional 1,500-Quna Premium offer growth materials and Season 2 Pass Shop coins.",
+      "start_date": "2026-12-16",
+      "end_date": "2027-03-10",
+      "timing_note": "Scheduled after maintenance. The December 16 patch says December 15 PST / December 16 CET; the dedicated article says December 16 using PT/CT labels. These opening-date differences remain unresolved. Activation and the exact opening time are unconfirmed. Sale table ends before March 9 PT / March 10 CT maintenance; the patch uses March 9 PST / March 10 CET. The dedicated article also says purchases, missions and claims end at March 10 maintenance (PST), conflicting with its sale table. Exact cutoff is unresolved; plan around the earlier Pacific date.",
+      "rewards": [
+        "Basic mission rewards include Soul Codices, Growth Pet Chests, Unique Sync Stones and enhancement materials",
+        "Premium adds larger rewards and Season 2 Pass Shop coins; five Resurrection Spiritstones on purchase",
+        "Repeat reward after level 100: 100 Soul Crystals (Basic), 200 (Premium)"
+      ],
+      "participation": "Once available, open Menu > Subscription, complete missions and claim rewards there. Each pass is once per character. Premium is optional at 1,500 Quna and applies only to the purchasing character. Pass levels can optionally be purchased for 50 Quna each.",
+      "details": [
+        "New Tide has a 50,000 Pass XP limit per character per week.",
+        "Claim earned rewards before the applicable pass maintenance cutoff. Do not assume a later mail-claim window.",
+        "Season 2 Pass Shop coins, listed energy items and Content Usage Ticket Selection Chests are deleted after March 10 maintenance. Coin Shop dates use March 9 PT / March 10 CT; notes separately say available until March 10 maintenance."
+      ],
+      "source_url": "https://aion2.plaync.com/en-us/board/notice/view?articleId=6b2261204e6662e14249eee9",
+      "action_url": "https://aion2.plaync.com/en-us/board/update/view?articleId=6b224500b91033e0fd9468f2"
+    },
+    {
+      "id": "aions-call-daeva-pass-2026",
+      "kind": "in-game",
+      "title": "Daeva Pass: AION's Call",
+      "summary": "A free 50-level Basic pass and optional 1,000-Quna Premium provide energy, ticket chests, consumables and Season 2 Pass Shop coins.",
+      "start_date": "2026-12-16",
+      "end_date": "2027-01-13",
+      "timing_note": "Scheduled after maintenance. The December 16 patch says December 15 PST / December 16 CET; the dedicated article says December 16 using PT/CT labels. These opening-date differences remain unresolved. Activation and the exact opening time are unconfirmed. Sale table ends before January 12 PT / January 13 CT maintenance; the patch uses January 12 PST / January 13 CET. The article separately says missions and claims end at January 13 maintenance without a timezone. No exact cutoff or later mail-claim window is confirmed.",
+      "rewards": [
+        "Basic: Small Odyle Energy, ticket-selection chests, Battle Enhance Scrolls and Resurrection Spiritstones",
+        "Premium: Odyle Energy, larger reward quantities and Season 2 Pass Shop coins; 20 Battle Enhance Scrolls on purchase",
+        "Repeat reward after level 50: one Battle Enhance Scroll (Basic), one Odyle Energy (Premium)"
+      ],
+      "participation": "Once available, use Menu > Subscription, complete missions and claim rewards. Each pass is once per character; optional Premium costs 1,000 Quna and benefits only its purchasing character. Optional level purchases cost 50 Quna each.",
+      "details": [
+        "AION's Call has a 15,000 Pass XP limit per character per week.",
+        "Season 2 coins and listed energy/ticket items have later March 10 maintenance removal dates. Those dates do not extend this pass's January missions or reward claims."
+      ],
+      "source_url": "https://aion2.plaync.com/en-us/board/notice/view?articleId=6b2261204e6662e14249eee9",
+      "action_url": "https://aion2.plaync.com/en-us/board/update/view?articleId=6b224500b91033e0fd9468f2"
+    },
+    {
+      "id": "holidays-with-friends-2026",
+      "kind": "community",
+      "title": "Holidays With Friends screenshot contest",
+      "summary": "Share an original holiday screenshot with two to four players on X or Instagram; ten winning screenshots can reward up to forty players.",
+      "start_date": "2026-12-16",
+      "end_date": "2027-01-01",
+      "starts_at": "2026-12-16T14:00:00Z",
+      "ends_at": "2027-01-01T07:59:00Z",
+      "timing_note": "Submissions: December 16 at 8:00 AM CST through January 1, 2027 at 1:59 AM CST in Chicago (December 16, 06:00 PST / 15:00 CET to December 31, 23:59 PST / January 1, 08:59 CET). Winners are announced January 8; rewards are scheduled within 24 hours afterward. No separate claim deadline is published.",
+      "rewards": [
+        "Each winning participant: three Skin Chests (10 Times) (Bound), three Mysterious Pet Chests (Bound), ten Customization Vouchers (Bound)"
+      ],
+      "participation": "Take your own unedited screenshot at an AION 2 seasonal location with one to three other players. Post on X or Instagram with region, server, every participant's character name, #AION2WITHFRIENDS and #AION2. Each participant may appear in only one submission; joining multiple submissions makes that player ineligible.",
+      "details": [
+        "Eligible account regions: Europe, NA East, NA West and South America. No AI-generated or edited entries.",
+        "Community Managers select ten screenshots based on following the prompt, originality, creativity and quality. All eligible participants in a winning screenshot receive rewards. Sanction history can exclude a submission from winning."
+      ],
+      "source_url": "https://aion2.plaync.com/en-us/board/notice/view?articleId=6b0f2feb5ca59dd72427130c"
+    },
+    {
+      "id": "brawler-photo-opp-2026",
+      "kind": "community",
+      "title": "Brawler Photo Opp",
+      "summary": "Show your Brawler in one of four screenshot categories for participation rewards and eight winner prizes.",
+      "start_date": "2026-12-16",
+      "end_date": "2027-01-06",
+      "starts_at": "2026-12-16T14:00:00Z",
+      "ends_at": "2027-01-06T07:59:00Z",
+      "timing_note": "Submissions: December 16 at 8:00 AM CST through January 6, 2027 at 1:59 AM CST in Chicago (December 16, 06:00 PST / 15:00 CET to January 5, 23:59 PST / January 6, 08:59 CET). Winners are announced January 22; rewards are scheduled within 24 hours afterward. No separate claim deadline is published.",
+      "rewards": [
+        "Participation: three Customization Vouchers (Bound)",
+        "Eight winners, two per category: three Appearance Change Vouchers (7 days) and ten Customization Vouchers (Bound)"
+      ],
+      "participation": "Submit your own unedited Brawler screenshot in the dedicated AION 2 Global Official Discord event thread linked from the announcement. Include region, server, character name and category: beauty, cool, funny or unique. The Brawler's weapons must be fully visible. One eligible submission per participant; participants cannot win multiple rewards.",
+      "details": [
+        "Eligible account regions: Europe, NA East, NA West and South America. No AI-generated or edited submissions. The Brawler design and screenshot must be your own work.",
+        "Winner selection considers prompt adherence, originality, creativity and quality; sanction history is screened. The seven-day voucher label is an item term, not a published campaign claim deadline."
+      ],
+      "source_url": "https://aion2.plaync.com/en-us/board/notice/view?articleId=6b0f2feb5ca59dd72427130c"
     }
   ]
 }
