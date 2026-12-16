@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-08T14:04:40.024528+00:00",
+  "updated_at": "2026-12-16T18:03:00.018724+00:00",
   "source": {
     "name": "general",
     "url": "https://discord.com/channels/1556392756836966481/1556392761337315329"
@@ -305,6 +305,18 @@
       "width": 1920,
       "height": 1080,
       "source_url": "https://discord.com/channels/1556392756836966481/1556392761337315329/1558161690938441778"
+    },
+    {
+      "id": "2adf3d121aa93730cf69336273687bddde147633b0ae0f1483bbbced6c8dd0ab",
+      "title": "Character Appearance Preview",
+      "description": "A character customization interface displaying a male character in a white and blue outfit with gold trim, alongside a grid of various armor and clothing options.",
+      "author": "citylordxie",
+      "posted_at": "2026-10-09T04:10:55.535000+00:00",
+      "image": "/assets/gallery/2adf3d121aa93730cf69336273687bddde147633b0ae0f1483bbbced6c8dd0ab.webp",
+      "thumbnail": "/assets/gallery/2adf3d121aa93730cf69336273687bddde147633b0ae0f1483bbbced6c8dd0ab-thumb.webp",
+      "width": 1920,
+      "height": 1080,
+      "source_url": "https://discord.com/channels/1556392756836966481/1556392761337315329/1557968581705072701"
     },
     {
       "id": "a024b2ab00d9319b0c2ce0a22fd5c3b7c5695b82fdfa11c32fbbd6d0b2164662",
