@@ -868,7 +868,7 @@
       ],
       "participation": "Once available, open Menu > Attendance. Rewards can be claimed once per server and are immediately delivered to inventory; all are untradeable.",
       "details": [
-        "The event article says attendance resets at midnight without a timezone; the patch notes say 23:00 PST / 08:00 CET. Check the in-game Attendance reset rather than assuming these agree.",
+        "The updated PLAYNC event page says attendance resets at 7:00 PST / 16:00 CET (9:00 AM CST in Chicago). The patch notes still say 23:00 PST / 08:00 CET (1:00 AM CST in Chicago). These are different resets; confirm the Attendance timer in game.",
         "Content Usage Ticket Selection Chests are deleted after March 10, 2027 maintenance. This later item-use date does not extend attendance or establish a separate claim window."
       ],
       "source_url": "https://aion2.plaync.com/en-us/eventon/board/event_notice/view?articleId=6b222fe8b91033e0fd94684c",
@@ -881,7 +881,7 @@
       "summary": "Log in for a 14-day attendance track featuring reindeer facewear and a snowman mask.",
       "start_date": "2026-12-16",
       "end_date": "2027-01-06",
-      "timing_note": "Scheduled after maintenance. The December 16 patch says December 15 PST / December 16 CET; the dedicated article says December 16 using PT/CT labels. These opening-date differences remain unresolved. Activation and the exact opening time are unconfirmed. The event article ends before January 6, 2027 maintenance labeled PST/CET; the patch says January 5 PST / January 6 CET. Preserve both dates and do not assume the later Pacific deadline. Exact cutoff is unconfirmed.",
+      "timing_note": "Scheduled after maintenance. The December 16 patch says December 15 PST / December 16 CET; the dedicated article says December 16 using PT/CT labels. These opening-date differences remain unresolved. Activation and the exact opening time are unconfirmed. The event article ends before January 6, 2027 maintenance labeled PST/CET; the patch says January 5 PST / January 6 CET, and Steam separately lists January 5 PT / January 6 CT. Preserve both dates and do not assume the later Pacific deadline. Exact cutoff is unconfirmed.",
       "rewards": [
         "Day 9: Mustache Reindeer Nose facewear, called Mustachioed Rudolph Nose in the patch",
         "Day 10: Snowman Mask",
@@ -889,7 +889,7 @@
       ],
       "participation": "Once available, claim daily rewards in Menu > Attendance. Rewards are once per server, untradeable and delivered directly to inventory.",
       "details": [
-        "The event article says attendance resets at midnight without a timezone; the patch notes say 23:00 PST / 08:00 CET. Check the in-game Attendance reset rather than assuming these agree.",
+        "The updated PLAYNC event page says attendance resets at 7:00 PST / 16:00 CET (9:00 AM CST in Chicago). The patch notes still say 23:00 PST / 08:00 CET (1:00 AM CST in Chicago). These are different resets; confirm the Attendance timer in game. The Steam announcement still says midnight without a timezone.",
         "The event Resurrection Spiritstones are deleted after March 10, 2027 maintenance. That is an item-use limit, not an extension to attendance or claiming."
       ],
       "source_url": "https://aion2.plaync.com/en-us/eventon/board/event_notice/view?articleId=6b222fe84e6662e14249ef2a",
@@ -1000,6 +1000,29 @@
         "Winner selection considers prompt adherence, originality, creativity and quality; sanction history is screened. The seven-day voucher label is an item term, not a published campaign claim deadline."
       ],
       "source_url": "https://aion2.plaync.com/en-us/board/notice/view?articleId=6b0f2feb5ca59dd72427130c"
+    },
+    {
+      "id": "holiday-advent-calendar-2026",
+      "kind": "in-game",
+      "title": "Holiday Advent Calendar",
+      "summary": "Log in daily for an in-game mail gift, including a Festive Hat on December 25; each mail expires seven days after receipt.",
+      "start_date": "2026-12-16",
+      "end_date": "2027-01-01",
+      "ends_at": "2027-01-01T07:59:00Z",
+      "timing_note": "Published opening: after December 16 maintenance; the exact opening time and delivery activation are unconfirmed. Participation closes January 1, 2027 at 1:59 AM CST in Chicago (December 31 at 23:59 PST / January 1 at 08:59 CET). Each mail has its own seven-day claim period from receipt; there is no single published final claim deadline.",
+      "rewards": [
+        "December 16, 18, 20, 22, 24, 26, 28 and 30: two Odyle Energy (Bound) each day",
+        "December 23: ten Skin Chests (10 Times) (Bound); December 25: one Festive Hat (Helm)",
+        "December 27: ten Mysterious Pet Chests (Bound); December 29: two Customization Vouchers (Bound)",
+        "December 31: one Appearance Change Voucher (7 days)"
+      ],
+      "participation": "Once the event opens, log in once each day and check in-game mail. Delivery is once per account per day. Collect each gift before its mail expires seven days after receipt. Check the mail timer in game; do not assume missed gifts can be collected later.",
+      "details": [
+        "Other dated gifts: December 17, three Soul Codex: Reset (Bound); December 19, five Growth Manastone Chests (Bound); December 21, five Growth Soulstone Chests (Bound).",
+        "Reward dates follow the official December calendar. The announcement does not specify a daily delivery/reset hour.",
+        "The Appearance Change Voucher (7 days) label is a separate item term. It does not change the seven-day mail-claim rule or extend participation."
+      ],
+      "source_url": "https://steamcommunity.com/games/3393110/announcements/detail/670636273800578728"
     }
   ]
 }
