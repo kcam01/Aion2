@@ -728,6 +728,24 @@
         "The revised Season 2 preview specifies March 9, 2027 (PST) for the gift-code cutoff, replacing the earlier March 10 wording without a timezone. This coupon deadline is separate from Season 2 coin usability."
       ],
       "source_url": "https://aion2.plaync.com/en-us/board/notice/view?articleId=6b1c01e04e6662e14249edd3"
+    },
+    {
+      "id": "holiday-new-year-coupon-2026",
+      "kind": "in-game",
+      "title": "Holiday & New Year Celebration Coupon",
+      "summary": "NC announced AION2WITHYOU, a holiday gift coupon for all servers, limited to once per account. Redemption is scheduled after December 16 maintenance; availability is not yet confirmed.",
+      "start_date": "2026-12-16",
+      "end_date": "2027-03-03",
+      "timing_note": "Published opening: December 16, 2026 after maintenance in both PST and CET. Published cutoff: before March 2, 2027 maintenance in PST / March 3 in CET; the schedule retains the later published calendar date. The PST line calls March 2 a Wednesday although it falls on Tuesday. Exact maintenance hours and the Chicago cutoff remain unconfirmed; do not assume the coupon is available yet.",
+      "rewards": [
+        "Holiday gift; reward contents are not specified in the current official article."
+      ],
+      "participation": "Once the coupon becomes available after maintenance, enter AION2WITHYOU in Settings > Miscellaneous > Account > Enter Coupon. Eligible on all servers, once per account.",
+      "details": [
+        "The latest direct official announcement omits the reward table still present in the news feed; reward quantities remain unconfirmed.",
+        "No separate reward delivery, in-game mail or claim deadline is published. The redemption cutoff is maintenance-based, not an exact timestamp."
+      ],
+      "source_url": "https://steamcommunity.com/games/3393110/announcements/detail/670636273800579325"
     }
   ]
 }
