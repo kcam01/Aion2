@@ -732,20 +732,29 @@
     {
       "id": "holiday-new-year-coupon-2026",
       "kind": "in-game",
-      "title": "Holiday & New Year Celebration Coupon",
-      "summary": "NC announced AION2WITHYOU, a holiday gift coupon for all servers, limited to once per account. Redemption is scheduled after December 16 maintenance; availability is not yet confirmed.",
+      "title": "Holiday coupon: current dates unconfirmed",
+      "summary": "AION2WITHYOU has eight confirmed rewards, once per account on all servers. The redemption dates were removed from both current notices; the displayed date range is superseded history.",
       "start_date": "2026-12-16",
       "end_date": "2027-03-03",
-      "timing_note": "Published opening: December 16, 2026 after maintenance in both PST and CET. Published cutoff: before March 2, 2027 maintenance in PST / March 3 in CET; the schedule retains the later published calendar date. The PST line calls March 2 a Wednesday although it falls on Tuesday. Exact maintenance hours and the Chicago cutoff remain unconfirmed; do not assume the coupon is available yet.",
+      "timing_note": "Superseded dates, retained for reference only: the displayed December 16, 2026 to March 3, 2027 range came from an earlier notice (opening after December 16 maintenance; closing before March 2 PST / March 3 CET maintenance). Both current official notices omit that window and give no replacement opening or cutoff. Do not rely on the old dates or assume the coupon is available.",
       "rewards": [
-        "Holiday gift; reward contents are not specified in the current official article."
+        "5 Resurrection Spiritstones (Bound)",
+        "5 Odyle Energy (Bound)",
+        "5 Growth Manastone Chests (Bound)",
+        "25 Battle Enhance Scrolls (Bound)",
+        "5 Empathy Candies (Bound)",
+        "2 Customization Vouchers (Bound)",
+        "5 Mysterious Pet Chests (Bound)",
+        "25 Holiday Lollipops (Bound), subject to the holiday-period restriction"
       ],
-      "participation": "Once the coupon becomes available after maintenance, enter AION2WITHYOU in Settings > Miscellaneous > Account > Enter Coupon. Eligible on all servers, once per account.",
+      "participation": "Check coupon availability in game, then enter AION2WITHYOU at Settings > Miscellaneous > Account > Enter Coupon. All servers are eligible, once per account. Activation is not separately confirmed.",
       "details": [
-        "The latest direct official announcement omits the reward table still present in the news feed; reward quantities remain unconfirmed.",
-        "No separate reward delivery, in-game mail or claim deadline is published. The redemption cutoff is maintenance-based, not an exact timestamp."
+        "Both current PLAYNC and Steam notices now publish the same eight rewards. The former December-to-March redemption window is no longer in either notice.",
+        "Holiday Lollipops can only be obtained and used during the Holiday event period. This coupon notice does not define that period or an exact lollipop cutoff; do not assume the former March date applies.",
+        "No current redemption cutoff, reward delivery date, separate mail expiry or reward-claim deadline is published. Check in-game availability and any item timer."
       ],
-      "source_url": "https://steamcommunity.com/games/3393110/announcements/detail/670636273800579325"
+      "source_url": "https://aion2.plaync.com/en-us/board/notice/view?articleId=6b218e301661b6444b4d8929",
+      "action_url": "https://steamcommunity.com/games/3393110/announcements/detail/670636273800579325"
     },
     {
       "id": "blessings-upon-atreia-2026",
