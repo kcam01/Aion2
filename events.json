@@ -1032,6 +1032,34 @@
         "The Appearance Change Voucher (7 days) label is a separate item term. It does not change the seven-day mail-claim rule or extend participation."
       ],
       "source_url": "https://steamcommunity.com/games/3393110/announcements/detail/670636273800578728"
+    },
+    {
+      "id": "december-16-twitch-drops-2026",
+      "kind": "drops",
+      "title": "Season 2 Twitch Drops",
+      "summary": "Seven scheduled watch rewards, including Frosty Snowman shoulderwear at 10 hours. Campaign activation and progress tracking are not yet confirmed.",
+      "start_date": "2026-12-16",
+      "end_date": "2027-01-05",
+      "ends_at": "2027-01-06T07:59:00Z",
+      "claim_by": "2027-01-20T07:59:00Z",
+      "claim_label": "Twitch Inventory claim deadline",
+      "timing_note": "Published watch window: December 16, 2026 at 11:00 AM CST through January 6, 2027 at 1:59 AM CST in Chicago (December 16, 09:00 to January 5, 23:59 PST). PLAYNC and Steam agree. These are scheduled times; confirm that the campaign is enabled and progress is counting.",
+      "rewards": [
+        "30 min: 15 Resurrection Spiritstones (Bound)",
+        "1 hr: 3 Customization Vouchers (Bound)",
+        "2 hr: 1 Appearance Change Voucher (7 Days) (Bound)",
+        "4 hr: 6 Soul Codex: Reset (Bound)",
+        "6 hr: 8 Odyle Energy (Bound)",
+        "8 hr: 3 Sync Stones (Bound)",
+        "10 hr: 1 Frosty Snowman (Shoulder)"
+      ],
+      "participation": "NC lists All Channels. During the published window, watch a participating AION 2 Twitch stream with Drops enabled. Confirm the Season 2 campaign is enabled and progress is counting in Twitch Inventory; claim each earned reward there.",
+      "details": [
+        "Watching ends January 6 at 1:59 AM CST. Claim already-earned rewards from Twitch Inventory before January 20 at 1:59 AM CST. The later claim deadline does not extend watching.",
+        "The Appearance Change Voucher (7 Days) label is an item term, separate from the watch window and Twitch Inventory claim deadline. No additional calendar use deadline is published."
+      ],
+      "source_url": "https://aion2.plaync.com/en-us/board/notice/view?articleId=6b1293eb60d368c4bc960e57",
+      "action_url": "https://www.twitch.tv/drops/inventory"
     }
   ]
 }
