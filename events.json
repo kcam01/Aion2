@@ -1097,12 +1097,12 @@
       "summary": "Earn increased bound Kina and Abyss Points in the Lower and Middle Abyss during the scheduled event.",
       "start_date": "2026-12-30",
       "end_date": "2027-01-20",
-      "timing_note": "Scheduled after December 30 maintenance through before January 20 maintenance, as published with PST/CET dates. Exact opening, closing and activation are unconfirmed. Normal reward amounts return after the event.",
+      "timing_note": "The dedicated event notice clarifies the regional closing dates: scheduled after December 30 maintenance through before January 19 maintenance in PST / January 20 maintenance in CET. Exact opening, closing and activation are unconfirmed. Normal reward amounts return after the event.",
       "rewards": [
         "Increased Kina (Bound) and Abyss Points earned in the Lower and Middle Abyss; no multiplier is published"
       ],
-      "participation": "After the boost is available, play in the Lower or Middle Abyss to earn the increased rewards. Check in game that the event is active and finish before January 20 maintenance; no separate claim is listed.",
-      "source_url": "https://aion2.plaync.com/en-us/board/update/view?articleId=6b34a86c792f576aeb656741"
+      "participation": "After the boost is available, play in the Lower or Middle Abyss to earn the increased rewards. Check in game that the event is active and finish before January 19 PST / January 20 CET maintenance; no separate claim is listed. Rewards go directly to inventory and event items are untradeable.",
+      "source_url": "https://aion2.plaync.com/en-us/eventon/board/event_notice/view?articleId=6b34c6569b4e393fdfdd03e2"
     },
     {
       "id": "holiday-twitch-drops-2026",
