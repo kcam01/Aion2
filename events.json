@@ -1035,6 +1035,23 @@
       "source_url": "https://steamcommunity.com/games/3393110/announcements/detail/670636273800578728"
     },
     {
+      "id": "holiday-mail-gift-2026",
+      "kind": "in-game",
+      "title": "Holiday Gift mail",
+      "summary": "NC says a Holiday Gift was sent to in-game mail on December 25 and must be collected before it expires on December 31.",
+      "start_date": "2026-12-25",
+      "end_date": "2026-12-31",
+      "timing_note": "The December 31, 2026 mail-expiry date is published without an exact hour or timezone. Check the timer in your in-game mail and collect the gift promptly. NC does not say whether this mail is the December 25 Advent Calendar gift.",
+      "rewards": [
+        "Holiday Gift; contents are not specified in the reminder"
+      ],
+      "participation": "Log in and check in-game mail for the Holiday Gift sent December 25. Claim it before the mail expires on December 31; follow the in-game timer because NC did not publish an exact cutoff time.",
+      "details": [
+        "NC separately announces a New Year's Gift available from January 1, 2027 at 12:00 PM CST in Chicago. Each New Year's Gift mail expires seven days after it is received; the notice gives no final login or delivery date."
+      ],
+      "source_url": "https://aion2.plaync.com/en-us/board/notice/view?articleId=6b349de0792f576aeb656695"
+    },
+    {
       "id": "december-16-twitch-drops-2026",
       "kind": "drops",
       "title": "Season 2 Twitch Drops",
