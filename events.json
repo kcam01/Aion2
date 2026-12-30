@@ -1052,6 +1052,53 @@
       "source_url": "https://aion2.plaync.com/en-us/board/notice/view?articleId=6b349de0792f576aeb656695"
     },
     {
+      "id": "new-journey-of-light-attendance-2026",
+      "kind": "in-game",
+      "title": "2027: A New Journey of Light attendance",
+      "summary": "A 28-day attendance track offers 2027 Party Glasses, a Hidden Cube key, ticket chests and Sync Stones.",
+      "start_date": "2026-12-30",
+      "end_date": "2027-02-03",
+      "timing_note": "Scheduled after December 30 maintenance through before February 3 maintenance, as published with PST/CET dates. The exact opening and closing times and activation are unconfirmed; finish check-ins before the listed maintenance.",
+      "rewards": [
+        "Day 7: 2027 Party Glasses (Skin: Eyes) (Bound)",
+        "Day 14: five Keys: Hidden Cube (Bound)",
+        "Day 21: five Content Usage Ticket Selection Chests (Bound)",
+        "Day 28: five Sync Stones (Bound)",
+        "Other days: Odyle Energy, Resurrection Spiritstones, Soul Crystals and Battle Enhance Scrolls (Bound)"
+      ],
+      "participation": "After the update is available, open the in-game Attendance menu and claim each day of the 28-day track. Check the in-game end time before February 3 maintenance; the notice gives no separate later claim deadline.",
+      "source_url": "https://aion2.plaync.com/en-us/board/update/view?articleId=6b34a86c792f576aeb656741"
+    },
+    {
+      "id": "new-year-support-chests-2026",
+      "kind": "in-game",
+      "title": "Happy New Year support chests",
+      "summary": "Two event chests cost 2,027 Kina each and offer combat supplies or growth materials.",
+      "start_date": "2026-12-30",
+      "end_date": "2027-01-20",
+      "timing_note": "Scheduled after December 30 maintenance through before January 20 maintenance, using the published PST/CET dates. No exact event opening or closing time or separate claim deadline is provided; shop activation remains unconfirmed.",
+      "rewards": [
+        "Combat Support Chest: four Odyle Energy, five Content Usage Ticket Selection Chests, 30 Resurrection Spiritstones and other combat consumables",
+        "Growth Support Chest: ten Mysterious Crystals, 100 Growth Pet Chests, ten Skin Chests (10 times), 3,000 Soul Crystals, ten Sync Stones, 50,000 Enhance Stones and other growth items"
+      ],
+      "participation": "Once available, open Shop > Event. Level 10 or higher characters can buy one Combat Support Chest and one Growth Support Chest per server, each for 2,027 Kina. Buy before January 20 maintenance; confirm the in-game shop cutoff.",
+      "source_url": "https://aion2.plaync.com/en-us/board/update/view?articleId=6b34a86c792f576aeb656741"
+    },
+    {
+      "id": "abyss-boost-2026-12-30",
+      "kind": "in-game",
+      "title": "Abyss gameplay boost",
+      "summary": "Earn increased bound Kina and Abyss Points in the Lower and Middle Abyss during the scheduled event.",
+      "start_date": "2026-12-30",
+      "end_date": "2027-01-20",
+      "timing_note": "Scheduled after December 30 maintenance through before January 20 maintenance, as published with PST/CET dates. Exact opening, closing and activation are unconfirmed. Normal reward amounts return after the event.",
+      "rewards": [
+        "Increased Kina (Bound) and Abyss Points earned in the Lower and Middle Abyss; no multiplier is published"
+      ],
+      "participation": "After the boost is available, play in the Lower or Middle Abyss to earn the increased rewards. Check in game that the event is active and finish before January 20 maintenance; no separate claim is listed.",
+      "source_url": "https://aion2.plaync.com/en-us/board/update/view?articleId=6b34a86c792f576aeb656741"
+    },
+    {
       "id": "december-16-twitch-drops-2026",
       "kind": "drops",
       "title": "Season 2 Twitch Drops",
