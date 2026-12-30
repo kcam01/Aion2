@@ -1099,6 +1099,35 @@
       "source_url": "https://aion2.plaync.com/en-us/board/update/view?articleId=6b34a86c792f576aeb656741"
     },
     {
+      "id": "holiday-twitch-drops-2026",
+      "kind": "drops",
+      "title": "Holiday Twitch Drops",
+      "summary": "Seven scheduled watch rewards include ten Mysterious Pet Chests, three Lower Abyss Rift Stones and six Sync Stones. Campaign activation and progress tracking are unconfirmed.",
+      "start_date": "2026-12-30",
+      "end_date": "2027-01-05",
+      "starts_at": "2026-12-30T17:00:00Z",
+      "ends_at": "2027-01-06T07:59:00Z",
+      "claim_by": "2027-01-20T07:59:00Z",
+      "claim_label": "Twitch Inventory claim deadline",
+      "timing_note": "Published watch window: December 30, 2026 at 11:00 AM CST through January 6, 2027 at 1:59 AM CST in Chicago (December 30, 09:00 to January 5, 23:59 PST). These are scheduled times; confirm the campaign is enabled and watch progress is counting.",
+      "rewards": [
+        "30 min: 15 Resurrection Spiritstones (Bound)",
+        "1 hr: 10 Mysterious Pet Chests (Bound)",
+        "2 hr: 1 Appearance Change Voucher (7 Days) (Bound)",
+        "4 hr: 6 Soul Codex: Reset (Bound)",
+        "6 hr: 6 Odyle Energy (Bound)",
+        "8 hr: 3 Lower Abyss Rift Stones (Bound)",
+        "10 hr: 6 Sync Stones (Bound)"
+      ],
+      "participation": "NC lists All Channels. During the published window, watch a participating AION 2 Twitch stream with Drops enabled. Confirm the Holiday campaign is enabled and progress is counting in Twitch Inventory; claim each earned reward there.",
+      "details": [
+        "Watching ends January 6 at 1:59 AM CST. Claim already-earned rewards from Twitch Inventory before January 20 at 1:59 AM CST. The later claim deadline does not extend watching.",
+        "The Appearance Change Voucher (7 Days) label is an item term, separate from the watch window and Twitch Inventory claim deadline."
+      ],
+      "source_url": "https://aion2.plaync.com/en-us/board/notice/view?articleId=6b33e710792f576aeb6565cf",
+      "action_url": "https://www.twitch.tv/drops/inventory"
+    },
+    {
       "id": "december-16-twitch-drops-2026",
       "kind": "drops",
       "title": "Season 2 Twitch Drops",
