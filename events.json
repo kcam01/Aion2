@@ -1066,8 +1066,11 @@
         "Day 28: five Sync Stones (Bound)",
         "Other days: Odyle Energy, Resurrection Spiritstones, Soul Crystals and Battle Enhance Scrolls (Bound)"
       ],
-      "participation": "After the update is available, open the in-game Attendance menu and claim each day of the 28-day track. Check the in-game end time before February 3 maintenance; the notice gives no separate later claim deadline.",
-      "source_url": "https://aion2.plaync.com/en-us/board/update/view?articleId=6b34a86c792f576aeb656741"
+      "participation": "After the update is available, open the in-game Attendance menu and claim each day of the 28-day track, once per server. The notice says attendance resets daily at midnight without naming a timezone. Rewards go to the Cube immediately and cannot be traded. Check the in-game end time before February 3 maintenance; the notice gives no separate later claim deadline.",
+      "details": [
+        "Odyle Energy, Content Usage Ticket Selection Chests and Resurrection Spiritstones from this event are scheduled for removal after March 10 maintenance. This is an item-removal date, not an extension of the attendance claim window."
+      ],
+      "source_url": "https://aion2.plaync.com/en-us/eventon/board/event_notice/view?articleId=6b34c8101252642c842df07c"
     },
     {
       "id": "new-year-support-chests-2026",
@@ -1081,8 +1084,11 @@
         "Combat Support Chest: four Odyle Energy, five Content Usage Ticket Selection Chests, 30 Resurrection Spiritstones and other combat consumables",
         "Growth Support Chest: ten Mysterious Crystals, 100 Growth Pet Chests, ten Skin Chests (10 times), 3,000 Soul Crystals, ten Sync Stones, 50,000 Enhance Stones and other growth items"
       ],
-      "participation": "Once available, open Shop > Event. Level 10 or higher characters can buy one Combat Support Chest and one Growth Support Chest per server, each for 2,027 Kina. Buy before January 20 maintenance; confirm the in-game shop cutoff.",
-      "source_url": "https://aion2.plaync.com/en-us/board/update/view?articleId=6b34a86c792f576aeb656741"
+      "participation": "Once available, open Shop > Event. Level 10 or higher characters can buy one Combat Support Chest and one Growth Support Chest per server, each for 2,027 Kina. Buy before January 20 maintenance; confirm the in-game shop cutoff. Event items are delivered immediately to the Cube and cannot be traded.",
+      "details": [
+        "Both event chests, Odyle Energy, Content Usage Ticket Selection Chests, Resurrection Spiritstones and Middle Abyss Rift Stones are scheduled for removal after March 10 maintenance. That item-removal date does not extend the January 20 purchase window."
+      ],
+      "source_url": "https://aion2.plaync.com/en-us/eventon/board/event_notice/view?articleId=6b34b524c94f8c730ec9a41c"
     },
     {
       "id": "abyss-boost-2026-12-30",
